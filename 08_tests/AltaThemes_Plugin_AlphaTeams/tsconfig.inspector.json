@@ -1,0 +1,5 @@
+{
+ "extends":"./tsconfig.json",
+ "compilerOptions":{"types":["@figma/plugin-typings"]},
+ "include":["src/inspector/**/*","src/ui/App.tsx","src/ui/main.tsx","src/sandbox/code.ts"]
+}

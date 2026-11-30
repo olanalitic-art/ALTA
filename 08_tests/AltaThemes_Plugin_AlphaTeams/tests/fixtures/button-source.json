@@ -1,0 +1,3676 @@
+{
+  "schema_version": "0.2.0",
+  "library": "Alta.Themes",
+  "components": [
+    {
+      "developer_name": "Button",
+      "label_ru": "Кнопка",
+      "source_file": "Alta.Themes/Controls/Buttons/Button.axaml",
+      "style_classes_declared_in_primary_source": [
+        "Primary",
+        "Secondary",
+        "cancel",
+        "dialog",
+        "no",
+        "ok",
+        "yes"
+      ],
+      "top_level_selectors_verbatim": [
+        "Button.dialog",
+        "Button",
+        "Button.Primary",
+        "Button.Secondary",
+        "StackPanel.toolbar Button",
+        "Button.ok /template/ ContentPresenter#PART_ContentPresenter",
+        "Button.yes /template/ ContentPresenter#PART_ContentPresenter",
+        "Button.no /template/ ContentPresenter#PART_ContentPresenter",
+        "Button.cancel /template/ ContentPresenter#PART_ContentPresenter"
+      ],
+      "style_rules": [
+        {
+          "selector": "Button.dialog",
+          "selector_chain": [
+            "Button.dialog"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 38,
+            "xml_path": "/*/*[2]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L38"
+          },
+          "setters": [
+            {
+              "property": "Padding",
+              "value": "10,5",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Padding\" Value=\"10,5\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 39,
+                "xml_path": "/*/*[2]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L39"
+              }
+            },
+            {
+              "property": "CornerRadius",
+              "value": "4",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"CornerRadius\" Value=\"4\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 40,
+                "xml_path": "/*/*[2]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L40"
+              }
+            },
+            {
+              "property": "MinWidth",
+              "value": "75",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"MinWidth\" Value=\"75\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 41,
+                "xml_path": "/*/*[2]/*[3]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L41"
+              }
+            },
+            {
+              "property": "Background",
+              "value": "{DynamicResource ButtonControlBackgroundBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Background\" Value=\"{DynamicResource ButtonControlBackgroundBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 42,
+                "xml_path": "/*/*[2]/*[4]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L42"
+              }
+            },
+            {
+              "property": "Foreground",
+              "value": "{DynamicResource ButtonControlForegroundBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Foreground\" Value=\"{DynamicResource ButtonControlForegroundBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 43,
+                "xml_path": "/*/*[2]/*[5]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L43"
+              }
+            },
+            {
+              "property": "HorizontalContentAlignment",
+              "value": "Center",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"HorizontalContentAlignment\" Value=\"Center\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 44,
+                "xml_path": "/*/*[2]/*[6]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L44"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "^:pointerover /template/ ContentPresenter",
+          "selector_chain": [
+            "Button.dialog",
+            "^:pointerover /template/ ContentPresenter"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 46,
+            "xml_path": "/*/*[2]/*[7]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L46"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource ButtonControlBackgroundHoverBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Background\" Value=\"{DynamicResource ButtonControlBackgroundHoverBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 47,
+                "xml_path": "/*/*[2]/*[7]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L47"
+              }
+            },
+            {
+              "property": "Foreground",
+              "value": "{DynamicResource ButtonControlForegroundHoverBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Foreground\" Value=\"{DynamicResource ButtonControlForegroundHoverBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 48,
+                "xml_path": "/*/*[2]/*[7]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L48"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "^:disabled /template/ ContentPresenter",
+          "selector_chain": [
+            "Button.dialog",
+            "^:disabled /template/ ContentPresenter"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 50,
+            "xml_path": "/*/*[2]/*[8]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L50"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource ButtonControlBackgroundDisabledBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Background\" Value=\"{DynamicResource ButtonControlBackgroundDisabledBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 51,
+                "xml_path": "/*/*[2]/*[8]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L51"
+              }
+            },
+            {
+              "property": "Foreground",
+              "value": "{DynamicResource ButtonControlForegroundDisabledBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Foreground\" Value=\"{DynamicResource ButtonControlForegroundDisabledBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 52,
+                "xml_path": "/*/*[2]/*[8]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L52"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "^:pressed /template/ ContentPresenter",
+          "selector_chain": [
+            "Button.dialog",
+            "^:pressed /template/ ContentPresenter"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 54,
+            "xml_path": "/*/*[2]/*[9]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L54"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource ButtonControlBackgroundPressedBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Background\" Value=\"{DynamicResource ButtonControlBackgroundPressedBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 55,
+                "xml_path": "/*/*[2]/*[9]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L55"
+              }
+            },
+            {
+              "property": "Foreground",
+              "value": "{DynamicResource ButtonControlForegroundPressedBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Foreground\" Value=\"{DynamicResource ButtonControlForegroundPressedBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 56,
+                "xml_path": "/*/*[2]/*[9]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L56"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "Button",
+          "selector_chain": [
+            "Button"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 60,
+            "xml_path": "/*/*[3]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L60"
+          },
+          "setters": [
+            {
+              "property": "FontSize",
+              "value": "14",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"FontSize\" Value=\"14\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 61,
+                "xml_path": "/*/*[3]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L61"
+              }
+            },
+            {
+              "property": "FontStyle",
+              "value": "Normal",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"FontStyle\" Value=\"Normal\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 62,
+                "xml_path": "/*/*[3]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L62"
+              }
+            },
+            {
+              "property": "FontWeight",
+              "value": "400",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"FontWeight\" Value=\"400\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 63,
+                "xml_path": "/*/*[3]/*[3]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L63"
+              }
+            },
+            {
+              "property": "FontFamily",
+              "value": "{DynamicResource RubikFont}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"FontFamily\" Value=\"{DynamicResource RubikFont}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 64,
+                "xml_path": "/*/*[3]/*[4]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L64"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "Button.Primary",
+          "selector_chain": [
+            "Button.Primary"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 67,
+            "xml_path": "/*/*[4]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L67"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource ButtonControlBackgroundBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Background\" Value=\"{DynamicResource ButtonControlBackgroundBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 68,
+                "xml_path": "/*/*[4]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L68"
+              }
+            },
+            {
+              "property": "Foreground",
+              "value": "{DynamicResource ButtonControlForegroundBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Foreground\" Value=\"{DynamicResource ButtonControlForegroundBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 69,
+                "xml_path": "/*/*[4]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L69"
+              }
+            },
+            {
+              "property": "CornerRadius",
+              "value": "4",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"CornerRadius\" Value=\"4\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 70,
+                "xml_path": "/*/*[4]/*[3]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L70"
+              }
+            },
+            {
+              "property": "Padding",
+              "value": "12,4",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Padding\" Value=\"12,4\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 71,
+                "xml_path": "/*/*[4]/*[4]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L71"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "^:pointerover /template/ ContentPresenter",
+          "selector_chain": [
+            "Button.Primary",
+            "^:pointerover /template/ ContentPresenter"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 73,
+            "xml_path": "/*/*[4]/*[5]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L73"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource ButtonControlBackgroundHoverBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Background\" Value=\"{DynamicResource ButtonControlBackgroundHoverBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 74,
+                "xml_path": "/*/*[4]/*[5]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L74"
+              }
+            },
+            {
+              "property": "Foreground",
+              "value": "{DynamicResource ButtonControlForegroundHoverBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Foreground\" Value=\"{DynamicResource ButtonControlForegroundHoverBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 75,
+                "xml_path": "/*/*[4]/*[5]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L75"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "^:disabled /template/ ContentPresenter",
+          "selector_chain": [
+            "Button.Primary",
+            "^:disabled /template/ ContentPresenter"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 77,
+            "xml_path": "/*/*[4]/*[6]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L77"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource ButtonControlBackgroundDisabledBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Background\" Value=\"{DynamicResource ButtonControlBackgroundDisabledBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 78,
+                "xml_path": "/*/*[4]/*[6]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L78"
+              }
+            },
+            {
+              "property": "Foreground",
+              "value": "{DynamicResource ButtonControlForegroundDisabledBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Foreground\" Value=\"{DynamicResource ButtonControlForegroundDisabledBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 79,
+                "xml_path": "/*/*[4]/*[6]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L79"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "^:pressed /template/ ContentPresenter",
+          "selector_chain": [
+            "Button.Primary",
+            "^:pressed /template/ ContentPresenter"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 81,
+            "xml_path": "/*/*[4]/*[7]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L81"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource ButtonControlBackgroundPressedBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Background\" Value=\"{DynamicResource ButtonControlBackgroundPressedBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 82,
+                "xml_path": "/*/*[4]/*[7]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L82"
+              }
+            },
+            {
+              "property": "Foreground",
+              "value": "{DynamicResource ButtonControlForegroundPressedBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Foreground\" Value=\"{DynamicResource ButtonControlForegroundPressedBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 83,
+                "xml_path": "/*/*[4]/*[7]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L83"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "Button.Secondary",
+          "selector_chain": [
+            "Button.Secondary"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 87,
+            "xml_path": "/*/*[5]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L87"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource ButtonControlSecondaryBackgroundBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Background\" Value=\"{DynamicResource ButtonControlSecondaryBackgroundBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 88,
+                "xml_path": "/*/*[5]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L88"
+              }
+            },
+            {
+              "property": "Foreground",
+              "value": "{DynamicResource ButtonControlSecondaryForegroundBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Foreground\" Value=\"{DynamicResource ButtonControlSecondaryForegroundBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 89,
+                "xml_path": "/*/*[5]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L89"
+              }
+            },
+            {
+              "property": "BorderBrush",
+              "value": "{DynamicResource ButtonControlSecondaryBorderBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"BorderBrush\" Value=\"{DynamicResource ButtonControlSecondaryBorderBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 90,
+                "xml_path": "/*/*[5]/*[3]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L90"
+              }
+            },
+            {
+              "property": "CornerRadius",
+              "value": "4",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"CornerRadius\" Value=\"4\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 91,
+                "xml_path": "/*/*[5]/*[4]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L91"
+              }
+            },
+            {
+              "property": "Padding",
+              "value": "12,4",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Padding\" Value=\"12,4\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 92,
+                "xml_path": "/*/*[5]/*[5]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L92"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "^:pointerover /template/ ContentPresenter",
+          "selector_chain": [
+            "Button.Secondary",
+            "^:pointerover /template/ ContentPresenter"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 94,
+            "xml_path": "/*/*[5]/*[6]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L94"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource ButtonControlSecondaryBackgroundHoverBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Background\" Value=\"{DynamicResource ButtonControlSecondaryBackgroundHoverBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 95,
+                "xml_path": "/*/*[5]/*[6]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L95"
+              }
+            },
+            {
+              "property": "BorderBrush",
+              "value": "{DynamicResource ButtonControlSecondaryBorderHoverBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"BorderBrush\" Value=\"{DynamicResource ButtonControlSecondaryBorderHoverBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 96,
+                "xml_path": "/*/*[5]/*[6]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L96"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "^:disabled /template/ ContentPresenter",
+          "selector_chain": [
+            "Button.Secondary",
+            "^:disabled /template/ ContentPresenter"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 98,
+            "xml_path": "/*/*[5]/*[7]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L98"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource ButtonControlSecondaryBackgroundDisabledBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Background\" Value=\"{DynamicResource ButtonControlSecondaryBackgroundDisabledBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 99,
+                "xml_path": "/*/*[5]/*[7]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L99"
+              }
+            },
+            {
+              "property": "Foreground",
+              "value": "{DynamicResource ButtonControlSecondaryForegroundDisabledBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Foreground\" Value=\"{DynamicResource ButtonControlSecondaryForegroundDisabledBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 100,
+                "xml_path": "/*/*[5]/*[7]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L100"
+              }
+            },
+            {
+              "property": "BorderBrush",
+              "value": "{DynamicResource ButtonControlSecondaryBorderDisabledBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"BorderBrush\" Value=\"{DynamicResource ButtonControlSecondaryBorderDisabledBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 101,
+                "xml_path": "/*/*[5]/*[7]/*[3]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L101"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "^:pressed /template/ ContentPresenter",
+          "selector_chain": [
+            "Button.Secondary",
+            "^:pressed /template/ ContentPresenter"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 103,
+            "xml_path": "/*/*[5]/*[8]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L103"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource ButtonControlSecondaryBackgroundPressedBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Background\" Value=\"{DynamicResource ButtonControlSecondaryBackgroundPressedBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 104,
+                "xml_path": "/*/*[5]/*[8]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L104"
+              }
+            },
+            {
+              "property": "BorderBrush",
+              "value": "{DynamicResource ButtonControlSecondaryBorderPressedBrush}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"BorderBrush\" Value=\"{DynamicResource ButtonControlSecondaryBorderPressedBrush}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 105,
+                "xml_path": "/*/*[5]/*[8]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L105"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "StackPanel.toolbar Button",
+          "selector_chain": [
+            "StackPanel.toolbar Button"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 109,
+            "xml_path": "/*/*[6]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L109"
+          },
+          "setters": [
+            {
+              "property": "Padding",
+              "value": "3",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Padding\" Value=\"3\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 110,
+                "xml_path": "/*/*[6]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L110"
+              }
+            },
+            {
+              "property": "Margin",
+              "value": "0",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Margin\" Value=\"0\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 111,
+                "xml_path": "/*/*[6]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L111"
+              }
+            },
+            {
+              "property": "Background",
+              "value": "Transparent",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Background\" Value=\"Transparent\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 112,
+                "xml_path": "/*/*[6]/*[3]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L112"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "Button.ok /template/ ContentPresenter#PART_ContentPresenter",
+          "selector_chain": [
+            "Button.ok /template/ ContentPresenter#PART_ContentPresenter"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 115,
+            "xml_path": "/*/*[7]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L115"
+          },
+          "setters": [
+            {
+              "property": "Content",
+              "value": "{x:Static prop:Resources.MessageBoxButton_Ok}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Content\" Value=\"{x:Static prop:Resources.MessageBoxButton_Ok}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 116,
+                "xml_path": "/*/*[7]/*",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L116"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "Button.yes /template/ ContentPresenter#PART_ContentPresenter",
+          "selector_chain": [
+            "Button.yes /template/ ContentPresenter#PART_ContentPresenter"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 118,
+            "xml_path": "/*/*[8]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L118"
+          },
+          "setters": [
+            {
+              "property": "Content",
+              "value": "{x:Static prop:Resources.MessageBoxButton_Yes}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Content\" Value=\"{x:Static prop:Resources.MessageBoxButton_Yes}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 119,
+                "xml_path": "/*/*[8]/*",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L119"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "Button.no /template/ ContentPresenter#PART_ContentPresenter",
+          "selector_chain": [
+            "Button.no /template/ ContentPresenter#PART_ContentPresenter"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 121,
+            "xml_path": "/*/*[9]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L121"
+          },
+          "setters": [
+            {
+              "property": "Content",
+              "value": "{x:Static prop:Resources.MessageBoxButton_No}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Content\" Value=\"{x:Static prop:Resources.MessageBoxButton_No}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 122,
+                "xml_path": "/*/*[9]/*",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L122"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "Button.cancel /template/ ContentPresenter#PART_ContentPresenter",
+          "selector_chain": [
+            "Button.cancel /template/ ContentPresenter#PART_ContentPresenter"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 124,
+            "xml_path": "/*/*[10]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L124"
+          },
+          "setters": [
+            {
+              "property": "Content",
+              "value": "{x:Static prop:Resources.MessageBoxButton_Cancel}",
+              "value_element": [],
+              "xml": "<Setter xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" xmlns:prop=\"clr-namespace:Alta.Themes.Properties\" Property=\"Content\" Value=\"{x:Static prop:Resources.MessageBoxButton_Cancel}\"/>",
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 125,
+                "xml_path": "/*/*[10]/*",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L125"
+              }
+            }
+          ]
+        }
+      ],
+      "control_templates": [],
+      "control_themes": [],
+      "all_resource_reference_sites": [
+        {
+          "key": "DefaultBackgroundBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Border",
+          "node_name": null,
+          "attribute": "Background",
+          "property": "Background",
+          "literal_expression": "{DynamicResource DefaultBackgroundBrush}",
+          "selector_chain": [],
+          "design_preview_only": true,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 7,
+            "xml_path": "/*/*[1]/*/*[1]/*",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L7"
+          }
+        },
+        {
+          "key": "DefaultBackgroundBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Border",
+          "node_name": null,
+          "attribute": "Background",
+          "property": "Background",
+          "literal_expression": "{DynamicResource DefaultBackgroundBrush}",
+          "selector_chain": [],
+          "design_preview_only": true,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 22,
+            "xml_path": "/*/*[1]/*/*[2]/*",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L22"
+          }
+        },
+        {
+          "key": "ButtonControlBackgroundBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Background",
+          "literal_expression": "{DynamicResource ButtonControlBackgroundBrush}",
+          "selector_chain": [
+            "Button.dialog"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 42,
+            "xml_path": "/*/*[2]/*[4]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L42"
+          }
+        },
+        {
+          "key": "ButtonControlForegroundBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Foreground",
+          "literal_expression": "{DynamicResource ButtonControlForegroundBrush}",
+          "selector_chain": [
+            "Button.dialog"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 43,
+            "xml_path": "/*/*[2]/*[5]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L43"
+          }
+        },
+        {
+          "key": "ButtonControlBackgroundHoverBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Background",
+          "literal_expression": "{DynamicResource ButtonControlBackgroundHoverBrush}",
+          "selector_chain": [
+            "Button.dialog",
+            "^:pointerover /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 47,
+            "xml_path": "/*/*[2]/*[7]/*[1]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L47"
+          }
+        },
+        {
+          "key": "ButtonControlForegroundHoverBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Foreground",
+          "literal_expression": "{DynamicResource ButtonControlForegroundHoverBrush}",
+          "selector_chain": [
+            "Button.dialog",
+            "^:pointerover /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 48,
+            "xml_path": "/*/*[2]/*[7]/*[2]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L48"
+          }
+        },
+        {
+          "key": "ButtonControlBackgroundDisabledBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Background",
+          "literal_expression": "{DynamicResource ButtonControlBackgroundDisabledBrush}",
+          "selector_chain": [
+            "Button.dialog",
+            "^:disabled /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 51,
+            "xml_path": "/*/*[2]/*[8]/*[1]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L51"
+          }
+        },
+        {
+          "key": "ButtonControlForegroundDisabledBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Foreground",
+          "literal_expression": "{DynamicResource ButtonControlForegroundDisabledBrush}",
+          "selector_chain": [
+            "Button.dialog",
+            "^:disabled /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 52,
+            "xml_path": "/*/*[2]/*[8]/*[2]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L52"
+          }
+        },
+        {
+          "key": "ButtonControlBackgroundPressedBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Background",
+          "literal_expression": "{DynamicResource ButtonControlBackgroundPressedBrush}",
+          "selector_chain": [
+            "Button.dialog",
+            "^:pressed /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 55,
+            "xml_path": "/*/*[2]/*[9]/*[1]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L55"
+          }
+        },
+        {
+          "key": "ButtonControlForegroundPressedBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Foreground",
+          "literal_expression": "{DynamicResource ButtonControlForegroundPressedBrush}",
+          "selector_chain": [
+            "Button.dialog",
+            "^:pressed /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 56,
+            "xml_path": "/*/*[2]/*[9]/*[2]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L56"
+          }
+        },
+        {
+          "key": "RubikFont",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "FontFamily",
+          "literal_expression": "{DynamicResource RubikFont}",
+          "selector_chain": [
+            "Button"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 64,
+            "xml_path": "/*/*[3]/*[4]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L64"
+          }
+        },
+        {
+          "key": "ButtonControlBackgroundBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Background",
+          "literal_expression": "{DynamicResource ButtonControlBackgroundBrush}",
+          "selector_chain": [
+            "Button.Primary"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 68,
+            "xml_path": "/*/*[4]/*[1]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L68"
+          }
+        },
+        {
+          "key": "ButtonControlForegroundBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Foreground",
+          "literal_expression": "{DynamicResource ButtonControlForegroundBrush}",
+          "selector_chain": [
+            "Button.Primary"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 69,
+            "xml_path": "/*/*[4]/*[2]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L69"
+          }
+        },
+        {
+          "key": "ButtonControlBackgroundHoverBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Background",
+          "literal_expression": "{DynamicResource ButtonControlBackgroundHoverBrush}",
+          "selector_chain": [
+            "Button.Primary",
+            "^:pointerover /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 74,
+            "xml_path": "/*/*[4]/*[5]/*[1]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L74"
+          }
+        },
+        {
+          "key": "ButtonControlForegroundHoverBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Foreground",
+          "literal_expression": "{DynamicResource ButtonControlForegroundHoverBrush}",
+          "selector_chain": [
+            "Button.Primary",
+            "^:pointerover /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 75,
+            "xml_path": "/*/*[4]/*[5]/*[2]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L75"
+          }
+        },
+        {
+          "key": "ButtonControlBackgroundDisabledBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Background",
+          "literal_expression": "{DynamicResource ButtonControlBackgroundDisabledBrush}",
+          "selector_chain": [
+            "Button.Primary",
+            "^:disabled /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 78,
+            "xml_path": "/*/*[4]/*[6]/*[1]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L78"
+          }
+        },
+        {
+          "key": "ButtonControlForegroundDisabledBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Foreground",
+          "literal_expression": "{DynamicResource ButtonControlForegroundDisabledBrush}",
+          "selector_chain": [
+            "Button.Primary",
+            "^:disabled /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 79,
+            "xml_path": "/*/*[4]/*[6]/*[2]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L79"
+          }
+        },
+        {
+          "key": "ButtonControlBackgroundPressedBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Background",
+          "literal_expression": "{DynamicResource ButtonControlBackgroundPressedBrush}",
+          "selector_chain": [
+            "Button.Primary",
+            "^:pressed /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 82,
+            "xml_path": "/*/*[4]/*[7]/*[1]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L82"
+          }
+        },
+        {
+          "key": "ButtonControlForegroundPressedBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Foreground",
+          "literal_expression": "{DynamicResource ButtonControlForegroundPressedBrush}",
+          "selector_chain": [
+            "Button.Primary",
+            "^:pressed /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 83,
+            "xml_path": "/*/*[4]/*[7]/*[2]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L83"
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBackgroundBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Background",
+          "literal_expression": "{DynamicResource ButtonControlSecondaryBackgroundBrush}",
+          "selector_chain": [
+            "Button.Secondary"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 88,
+            "xml_path": "/*/*[5]/*[1]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L88"
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryForegroundBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Foreground",
+          "literal_expression": "{DynamicResource ButtonControlSecondaryForegroundBrush}",
+          "selector_chain": [
+            "Button.Secondary"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 89,
+            "xml_path": "/*/*[5]/*[2]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L89"
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBorderBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "BorderBrush",
+          "literal_expression": "{DynamicResource ButtonControlSecondaryBorderBrush}",
+          "selector_chain": [
+            "Button.Secondary"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 90,
+            "xml_path": "/*/*[5]/*[3]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L90"
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBackgroundHoverBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Background",
+          "literal_expression": "{DynamicResource ButtonControlSecondaryBackgroundHoverBrush}",
+          "selector_chain": [
+            "Button.Secondary",
+            "^:pointerover /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 95,
+            "xml_path": "/*/*[5]/*[6]/*[1]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L95"
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBorderHoverBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "BorderBrush",
+          "literal_expression": "{DynamicResource ButtonControlSecondaryBorderHoverBrush}",
+          "selector_chain": [
+            "Button.Secondary",
+            "^:pointerover /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 96,
+            "xml_path": "/*/*[5]/*[6]/*[2]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L96"
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBackgroundDisabledBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Background",
+          "literal_expression": "{DynamicResource ButtonControlSecondaryBackgroundDisabledBrush}",
+          "selector_chain": [
+            "Button.Secondary",
+            "^:disabled /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 99,
+            "xml_path": "/*/*[5]/*[7]/*[1]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L99"
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryForegroundDisabledBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Foreground",
+          "literal_expression": "{DynamicResource ButtonControlSecondaryForegroundDisabledBrush}",
+          "selector_chain": [
+            "Button.Secondary",
+            "^:disabled /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 100,
+            "xml_path": "/*/*[5]/*[7]/*[2]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L100"
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBorderDisabledBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "BorderBrush",
+          "literal_expression": "{DynamicResource ButtonControlSecondaryBorderDisabledBrush}",
+          "selector_chain": [
+            "Button.Secondary",
+            "^:disabled /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 101,
+            "xml_path": "/*/*[5]/*[7]/*[3]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L101"
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBackgroundPressedBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "Background",
+          "literal_expression": "{DynamicResource ButtonControlSecondaryBackgroundPressedBrush}",
+          "selector_chain": [
+            "Button.Secondary",
+            "^:pressed /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 104,
+            "xml_path": "/*/*[5]/*[8]/*[1]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L104"
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBorderPressedBrush",
+          "reference_kind": "DynamicResource",
+          "node_type": "Setter",
+          "node_name": null,
+          "attribute": "Value",
+          "property": "BorderBrush",
+          "literal_expression": "{DynamicResource ButtonControlSecondaryBorderPressedBrush}",
+          "selector_chain": [
+            "Button.Secondary",
+            "^:pressed /template/ ContentPresenter"
+          ],
+          "design_preview_only": false,
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+            "line": 105,
+            "xml_path": "/*/*[5]/*[8]/*[2]",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L105"
+          }
+        }
+      ],
+      "contextual_style_rules_from_other_repository_files": [],
+      "brushes": [
+        {
+          "key": "ButtonControlBackgroundBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlBackgroundBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Background",
+              "literal_expression": "{DynamicResource ButtonControlBackgroundBrush}",
+              "selector_chain": [
+                "Button.dialog"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 42,
+                "xml_path": "/*/*[2]/*[4]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L42"
+              }
+            },
+            {
+              "key": "ButtonControlBackgroundBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Background",
+              "literal_expression": "{DynamicResource ButtonControlBackgroundBrush}",
+              "selector_chain": [
+                "Button.Primary"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 68,
+                "xml_path": "/*/*[4]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L68"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundBrush",
+                "Color": "{StaticResource LightBlue9}"
+              },
+              "color_expression": "{StaticResource LightBlue9}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#4561DB",
+                "chain": [
+                  "LightBlue9"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundBrush",
+                  "Color": "{StaticResource LightBlue9}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlBackgroundBrush\" Color=\"{StaticResource LightBlue9}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 12,
+                "xml_path": "/*/*[4]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L12"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundBrush",
+                "Color": "{StaticResource DarkBlue7}"
+              },
+              "color_expression": "{StaticResource DarkBlue7}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#5684DD",
+                "chain": [
+                  "DarkBlue7"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundBrush",
+                  "Color": "{StaticResource DarkBlue7}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlBackgroundBrush\" Color=\"{StaticResource DarkBlue7}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 12,
+                "xml_path": "/*/*[4]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L12"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlBackgroundDisabledBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlBackgroundDisabledBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Background",
+              "literal_expression": "{DynamicResource ButtonControlBackgroundDisabledBrush}",
+              "selector_chain": [
+                "Button.dialog",
+                "^:disabled /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 51,
+                "xml_path": "/*/*[2]/*[8]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L51"
+              }
+            },
+            {
+              "key": "ButtonControlBackgroundDisabledBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Background",
+              "literal_expression": "{DynamicResource ButtonControlBackgroundDisabledBrush}",
+              "selector_chain": [
+                "Button.Primary",
+                "^:disabled /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 78,
+                "xml_path": "/*/*[4]/*[6]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L78"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundDisabledBrush",
+                "Color": "{StaticResource LightGray3}"
+              },
+              "color_expression": "{StaticResource LightGray3}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#F3F4F7",
+                "chain": [
+                  "LightGray3"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundDisabledBrush",
+                  "Color": "{StaticResource LightGray3}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlBackgroundDisabledBrush\" Color=\"{StaticResource LightGray3}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 16,
+                "xml_path": "/*/*[8]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L16"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundDisabledBrush",
+                "Color": "{StaticResource DarkGray11}"
+              },
+              "color_expression": "{StaticResource DarkGray11}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#585E6C",
+                "chain": [
+                  "DarkGray11"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundDisabledBrush",
+                  "Color": "{StaticResource DarkGray11}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 16,
+                "xml_path": "/*/*[8]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L16"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlBackgroundHoverBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlBackgroundHoverBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Background",
+              "literal_expression": "{DynamicResource ButtonControlBackgroundHoverBrush}",
+              "selector_chain": [
+                "Button.dialog",
+                "^:pointerover /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 47,
+                "xml_path": "/*/*[2]/*[7]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L47"
+              }
+            },
+            {
+              "key": "ButtonControlBackgroundHoverBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Background",
+              "literal_expression": "{DynamicResource ButtonControlBackgroundHoverBrush}",
+              "selector_chain": [
+                "Button.Primary",
+                "^:pointerover /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 74,
+                "xml_path": "/*/*[4]/*[5]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L74"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundHoverBrush",
+                "Color": "{StaticResource LightBlue11}"
+              },
+              "color_expression": "{StaticResource LightBlue11}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#1E2F93",
+                "chain": [
+                  "LightBlue11"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundHoverBrush",
+                  "Color": "{StaticResource LightBlue11}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlBackgroundHoverBrush\" Color=\"{StaticResource LightBlue11}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 13,
+                "xml_path": "/*/*[5]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L13"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundHoverBrush",
+                "Color": "{StaticResource DarkBlue9}"
+              },
+              "color_expression": "{StaticResource DarkBlue9}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#1E4898",
+                "chain": [
+                  "DarkBlue9"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundHoverBrush",
+                  "Color": "{StaticResource DarkBlue9}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlBackgroundHoverBrush\" Color=\"{StaticResource DarkBlue9}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 13,
+                "xml_path": "/*/*[5]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L13"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlBackgroundLoadingBrush",
+          "declared_family_key": true,
+          "usage_status": "declared_family_key_without_reference_in_component_source",
+          "application_sites": [],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundLoadingBrush",
+                "Color": "{StaticResource LightBlue12}"
+              },
+              "color_expression": "{StaticResource LightBlue12}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#121F7A",
+                "chain": [
+                  "LightBlue12"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundLoadingBrush",
+                  "Color": "{StaticResource LightBlue12}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlBackgroundLoadingBrush\" Color=\"{StaticResource LightBlue12}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 15,
+                "xml_path": "/*/*[7]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L15"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundLoadingBrush",
+                "Color": "{StaticResource DarkBlue12}"
+              },
+              "color_expression": "{StaticResource DarkBlue12}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#15284D",
+                "chain": [
+                  "DarkBlue12"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundLoadingBrush",
+                  "Color": "{StaticResource DarkBlue12}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlBackgroundLoadingBrush\" Color=\"{StaticResource DarkBlue12}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 15,
+                "xml_path": "/*/*[7]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L15"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlBackgroundPressedBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlBackgroundPressedBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Background",
+              "literal_expression": "{DynamicResource ButtonControlBackgroundPressedBrush}",
+              "selector_chain": [
+                "Button.dialog",
+                "^:pressed /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 55,
+                "xml_path": "/*/*[2]/*[9]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L55"
+              }
+            },
+            {
+              "key": "ButtonControlBackgroundPressedBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Background",
+              "literal_expression": "{DynamicResource ButtonControlBackgroundPressedBrush}",
+              "selector_chain": [
+                "Button.Primary",
+                "^:pressed /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 82,
+                "xml_path": "/*/*[4]/*[7]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L82"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundPressedBrush",
+                "Color": "{StaticResource LightBlue12}"
+              },
+              "color_expression": "{StaticResource LightBlue12}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#121F7A",
+                "chain": [
+                  "LightBlue12"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundPressedBrush",
+                  "Color": "{StaticResource LightBlue12}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlBackgroundPressedBrush\" Color=\"{StaticResource LightBlue12}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 14,
+                "xml_path": "/*/*[6]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L14"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundPressedBrush",
+                "Color": "{StaticResource DarkBlue12}"
+              },
+              "color_expression": "{StaticResource DarkBlue12}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#15284D",
+                "chain": [
+                  "DarkBlue12"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlBackgroundPressedBrush",
+                  "Color": "{StaticResource DarkBlue12}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlBackgroundPressedBrush\" Color=\"{StaticResource DarkBlue12}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 14,
+                "xml_path": "/*/*[6]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L14"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlForegroundBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlForegroundBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Foreground",
+              "literal_expression": "{DynamicResource ButtonControlForegroundBrush}",
+              "selector_chain": [
+                "Button.dialog"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 43,
+                "xml_path": "/*/*[2]/*[5]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L43"
+              }
+            },
+            {
+              "key": "ButtonControlForegroundBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Foreground",
+              "literal_expression": "{DynamicResource ButtonControlForegroundBrush}",
+              "selector_chain": [
+                "Button.Primary"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 69,
+                "xml_path": "/*/*[4]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L69"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundBrush",
+                "Color": "White"
+              },
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundBrush",
+                  "Color": "White"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlForegroundBrush\" Color=\"White\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 17,
+                "xml_path": "/*/*[9]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L17"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundBrush",
+                "Color": "White"
+              },
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundBrush",
+                  "Color": "White"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlForegroundBrush\" Color=\"White\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 17,
+                "xml_path": "/*/*[9]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L17"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlForegroundDisabledBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlForegroundDisabledBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Foreground",
+              "literal_expression": "{DynamicResource ButtonControlForegroundDisabledBrush}",
+              "selector_chain": [
+                "Button.dialog",
+                "^:disabled /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 52,
+                "xml_path": "/*/*[2]/*[8]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L52"
+              }
+            },
+            {
+              "key": "ButtonControlForegroundDisabledBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Foreground",
+              "literal_expression": "{DynamicResource ButtonControlForegroundDisabledBrush}",
+              "selector_chain": [
+                "Button.Primary",
+                "^:disabled /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 79,
+                "xml_path": "/*/*[4]/*[6]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L79"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundDisabledBrush",
+                "Color": "{StaticResource LightGray7}"
+              },
+              "color_expression": "{StaticResource LightGray7}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#B3BACB",
+                "chain": [
+                  "LightGray7"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundDisabledBrush",
+                  "Color": "{StaticResource LightGray7}"
+                },
+                "text": null,
+                "tail": "\n\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlForegroundDisabledBrush\" Color=\"{StaticResource LightGray7}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 20,
+                "xml_path": "/*/*[12]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L20"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundDisabledBrush",
+                "Color": "{StaticResource DarkGray7}"
+              },
+              "color_expression": "{StaticResource DarkGray7}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#C7C9CE",
+                "chain": [
+                  "DarkGray7"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundDisabledBrush",
+                  "Color": "{StaticResource DarkGray7}"
+                },
+                "text": null,
+                "tail": "\n\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlForegroundDisabledBrush\" Color=\"{StaticResource DarkGray7}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 20,
+                "xml_path": "/*/*[12]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L20"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlForegroundHoverBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlForegroundHoverBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Foreground",
+              "literal_expression": "{DynamicResource ButtonControlForegroundHoverBrush}",
+              "selector_chain": [
+                "Button.dialog",
+                "^:pointerover /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 48,
+                "xml_path": "/*/*[2]/*[7]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L48"
+              }
+            },
+            {
+              "key": "ButtonControlForegroundHoverBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Foreground",
+              "literal_expression": "{DynamicResource ButtonControlForegroundHoverBrush}",
+              "selector_chain": [
+                "Button.Primary",
+                "^:pointerover /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 75,
+                "xml_path": "/*/*[4]/*[5]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L75"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundHoverBrush",
+                "Color": "White"
+              },
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundHoverBrush",
+                  "Color": "White"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlForegroundHoverBrush\" Color=\"White\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 18,
+                "xml_path": "/*/*[10]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L18"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundHoverBrush",
+                "Color": "White"
+              },
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundHoverBrush",
+                  "Color": "White"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlForegroundHoverBrush\" Color=\"White\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 18,
+                "xml_path": "/*/*[10]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L18"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlForegroundPressedBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlForegroundPressedBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Foreground",
+              "literal_expression": "{DynamicResource ButtonControlForegroundPressedBrush}",
+              "selector_chain": [
+                "Button.dialog",
+                "^:pressed /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 56,
+                "xml_path": "/*/*[2]/*[9]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L56"
+              }
+            },
+            {
+              "key": "ButtonControlForegroundPressedBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Foreground",
+              "literal_expression": "{DynamicResource ButtonControlForegroundPressedBrush}",
+              "selector_chain": [
+                "Button.Primary",
+                "^:pressed /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 83,
+                "xml_path": "/*/*[4]/*[7]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L83"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundPressedBrush",
+                "Color": "White"
+              },
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundPressedBrush",
+                  "Color": "White"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlForegroundPressedBrush\" Color=\"White\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 19,
+                "xml_path": "/*/*[11]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L19"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundPressedBrush",
+                "Color": "White"
+              },
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlForegroundPressedBrush",
+                  "Color": "White"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlForegroundPressedBrush\" Color=\"White\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 19,
+                "xml_path": "/*/*[11]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L19"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBackgroundBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlSecondaryBackgroundBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Background",
+              "literal_expression": "{DynamicResource ButtonControlSecondaryBackgroundBrush}",
+              "selector_chain": [
+                "Button.Secondary"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 88,
+                "xml_path": "/*/*[5]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L88"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundBrush",
+                "Color": "White"
+              },
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundBrush",
+                  "Color": "White"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBackgroundBrush\" Color=\"White\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 22,
+                "xml_path": "/*/*[13]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L22"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundBrush",
+                "Color": "{StaticResource DarkGray13}"
+              },
+              "color_expression": "{StaticResource DarkGray13}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#2E3136",
+                "chain": [
+                  "DarkGray13"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundBrush",
+                  "Color": "{StaticResource DarkGray13}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBackgroundBrush\" Color=\"{StaticResource DarkGray13}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 22,
+                "xml_path": "/*/*[13]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L22"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBackgroundDisabledBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlSecondaryBackgroundDisabledBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Background",
+              "literal_expression": "{DynamicResource ButtonControlSecondaryBackgroundDisabledBrush}",
+              "selector_chain": [
+                "Button.Secondary",
+                "^:disabled /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 99,
+                "xml_path": "/*/*[5]/*[7]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L99"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundDisabledBrush",
+                "Color": "{StaticResource LightGray3}"
+              },
+              "color_expression": "{StaticResource LightGray3}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#F3F4F7",
+                "chain": [
+                  "LightGray3"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundDisabledBrush",
+                  "Color": "{StaticResource LightGray3}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBackgroundDisabledBrush\" Color=\"{StaticResource LightGray3}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 26,
+                "xml_path": "/*/*[17]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L26"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundDisabledBrush",
+                "Color": "{StaticResource DarkGray11}"
+              },
+              "color_expression": "{StaticResource DarkGray11}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#585E6C",
+                "chain": [
+                  "DarkGray11"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundDisabledBrush",
+                  "Color": "{StaticResource DarkGray11}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 26,
+                "xml_path": "/*/*[17]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L26"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBackgroundHoverBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlSecondaryBackgroundHoverBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Background",
+              "literal_expression": "{DynamicResource ButtonControlSecondaryBackgroundHoverBrush}",
+              "selector_chain": [
+                "Button.Secondary",
+                "^:pointerover /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 95,
+                "xml_path": "/*/*[5]/*[6]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L95"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundHoverBrush",
+                "Color": "White"
+              },
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundHoverBrush",
+                  "Color": "White"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBackgroundHoverBrush\" Color=\"White\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 23,
+                "xml_path": "/*/*[14]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L23"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundHoverBrush",
+                "Color": "{StaticResource DarkGray12}"
+              },
+              "color_expression": "{StaticResource DarkGray12}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#3D414B",
+                "chain": [
+                  "DarkGray12"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundHoverBrush",
+                  "Color": "{StaticResource DarkGray12}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBackgroundHoverBrush\" Color=\"{StaticResource DarkGray12}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 23,
+                "xml_path": "/*/*[14]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L23"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBackgroundLoadingBrush",
+          "declared_family_key": true,
+          "usage_status": "declared_family_key_without_reference_in_component_source",
+          "application_sites": [],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundLoadingBrush",
+                "Color": "White"
+              },
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundLoadingBrush",
+                  "Color": "White"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBackgroundLoadingBrush\" Color=\"White\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 25,
+                "xml_path": "/*/*[16]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L25"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundLoadingBrush",
+                "Color": "{StaticResource DarkGray12}"
+              },
+              "color_expression": "{StaticResource DarkGray12}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#3D414B",
+                "chain": [
+                  "DarkGray12"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundLoadingBrush",
+                  "Color": "{StaticResource DarkGray12}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBackgroundLoadingBrush\" Color=\"{StaticResource DarkGray12}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 25,
+                "xml_path": "/*/*[16]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L25"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBackgroundPressedBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlSecondaryBackgroundPressedBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Background",
+              "literal_expression": "{DynamicResource ButtonControlSecondaryBackgroundPressedBrush}",
+              "selector_chain": [
+                "Button.Secondary",
+                "^:pressed /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 104,
+                "xml_path": "/*/*[5]/*[8]/*[1]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L104"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundPressedBrush",
+                "Color": "White"
+              },
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundPressedBrush",
+                  "Color": "White"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBackgroundPressedBrush\" Color=\"White\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 24,
+                "xml_path": "/*/*[15]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L24"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundPressedBrush",
+                "Color": "{StaticResource DarkGray12}"
+              },
+              "color_expression": "{StaticResource DarkGray12}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#3D414B",
+                "chain": [
+                  "DarkGray12"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundPressedBrush",
+                  "Color": "{StaticResource DarkGray12}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBackgroundPressedBrush\" Color=\"{StaticResource DarkGray12}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 24,
+                "xml_path": "/*/*[15]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L24"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBorderBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlSecondaryBorderBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "BorderBrush",
+              "literal_expression": "{DynamicResource ButtonControlSecondaryBorderBrush}",
+              "selector_chain": [
+                "Button.Secondary"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 90,
+                "xml_path": "/*/*[5]/*[3]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L90"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderBrush",
+                "Color": "{StaticResource LightGray6}"
+              },
+              "color_expression": "{StaticResource LightGray6}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#CCD0DC",
+                "chain": [
+                  "LightGray6"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderBrush",
+                  "Color": "{StaticResource LightGray6}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBorderBrush\" Color=\"{StaticResource LightGray6}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 27,
+                "xml_path": "/*/*[18]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L27"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderBrush",
+                "Color": "{StaticResource DarkGray11}"
+              },
+              "color_expression": "{StaticResource DarkGray11}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#585E6C",
+                "chain": [
+                  "DarkGray11"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderBrush",
+                  "Color": "{StaticResource DarkGray11}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBorderBrush\" Color=\"{StaticResource DarkGray11}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 27,
+                "xml_path": "/*/*[18]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L27"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBorderDisabledBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlSecondaryBorderDisabledBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "BorderBrush",
+              "literal_expression": "{DynamicResource ButtonControlSecondaryBorderDisabledBrush}",
+              "selector_chain": [
+                "Button.Secondary",
+                "^:disabled /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 101,
+                "xml_path": "/*/*[5]/*[7]/*[3]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L101"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderDisabledBrush",
+                "Color": "{StaticResource LightGray5}"
+              },
+              "color_expression": "{StaticResource LightGray5}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#E2E4EB",
+                "chain": [
+                  "LightGray5"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderDisabledBrush",
+                  "Color": "{StaticResource LightGray5}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBorderDisabledBrush\" Color=\"{StaticResource LightGray5}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 31,
+                "xml_path": "/*/*[22]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L31"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderDisabledBrush",
+                "Color": "{StaticResource DarkGray11}"
+              },
+              "color_expression": "{StaticResource DarkGray11}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#585E6C",
+                "chain": [
+                  "DarkGray11"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderDisabledBrush",
+                  "Color": "{StaticResource DarkGray11}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBorderDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 31,
+                "xml_path": "/*/*[22]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L31"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBorderHoverBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlSecondaryBorderHoverBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "BorderBrush",
+              "literal_expression": "{DynamicResource ButtonControlSecondaryBorderHoverBrush}",
+              "selector_chain": [
+                "Button.Secondary",
+                "^:pointerover /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 96,
+                "xml_path": "/*/*[5]/*[6]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L96"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderHoverBrush",
+                "Color": "{StaticResource LightGray8}"
+              },
+              "color_expression": "{StaticResource LightGray8}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#9BA4BA",
+                "chain": [
+                  "LightGray8"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderHoverBrush",
+                  "Color": "{StaticResource LightGray8}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBorderHoverBrush\" Color=\"{StaticResource LightGray8}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 28,
+                "xml_path": "/*/*[19]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L28"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderHoverBrush",
+                "Color": "{StaticResource DarkGray11}"
+              },
+              "color_expression": "{StaticResource DarkGray11}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#585E6C",
+                "chain": [
+                  "DarkGray11"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderHoverBrush",
+                  "Color": "{StaticResource DarkGray11}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBorderHoverBrush\" Color=\"{StaticResource DarkGray11}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 28,
+                "xml_path": "/*/*[19]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L28"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBorderLoadingBrush",
+          "declared_family_key": true,
+          "usage_status": "declared_family_key_without_reference_in_component_source",
+          "application_sites": [],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderLoadingBrush",
+                "Color": "{StaticResource LightGray6}"
+              },
+              "color_expression": "{StaticResource LightGray6}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#CCD0DC",
+                "chain": [
+                  "LightGray6"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderLoadingBrush",
+                  "Color": "{StaticResource LightGray6}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBorderLoadingBrush\" Color=\"{StaticResource LightGray6}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 30,
+                "xml_path": "/*/*[21]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L30"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderLoadingBrush",
+                "Color": "{StaticResource DarkGray11}"
+              },
+              "color_expression": "{StaticResource DarkGray11}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#585E6C",
+                "chain": [
+                  "DarkGray11"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderLoadingBrush",
+                  "Color": "{StaticResource DarkGray11}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBorderLoadingBrush\" Color=\"{StaticResource DarkGray11}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 30,
+                "xml_path": "/*/*[21]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L30"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryBorderPressedBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlSecondaryBorderPressedBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "BorderBrush",
+              "literal_expression": "{DynamicResource ButtonControlSecondaryBorderPressedBrush}",
+              "selector_chain": [
+                "Button.Secondary",
+                "^:pressed /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 105,
+                "xml_path": "/*/*[5]/*[8]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L105"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderPressedBrush",
+                "Color": "{StaticResource LightGray10}"
+              },
+              "color_expression": "{StaticResource LightGray10}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#626E8E",
+                "chain": [
+                  "LightGray10"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderPressedBrush",
+                  "Color": "{StaticResource LightGray10}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBorderPressedBrush\" Color=\"{StaticResource LightGray10}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 29,
+                "xml_path": "/*/*[20]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L29"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderPressedBrush",
+                "Color": "{StaticResource DarkGray10}"
+              },
+              "color_expression": "{StaticResource DarkGray10}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#7D8394",
+                "chain": [
+                  "DarkGray10"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderPressedBrush",
+                  "Color": "{StaticResource DarkGray10}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBorderPressedBrush\" Color=\"{StaticResource DarkGray10}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 29,
+                "xml_path": "/*/*[20]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L29"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryForegroundBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlSecondaryForegroundBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Foreground",
+              "literal_expression": "{DynamicResource ButtonControlSecondaryForegroundBrush}",
+              "selector_chain": [
+                "Button.Secondary"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 89,
+                "xml_path": "/*/*[5]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L89"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryForegroundBrush",
+                "Color": "{StaticResource LightGray12}"
+              },
+              "color_expression": "{StaticResource LightGray12}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#303646",
+                "chain": [
+                  "LightGray12"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryForegroundBrush",
+                  "Color": "{StaticResource LightGray12}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryForegroundBrush\" Color=\"{StaticResource LightGray12}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 32,
+                "xml_path": "/*/*[23]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L32"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryForegroundBrush",
+                "Color": "White"
+              },
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryForegroundBrush",
+                  "Color": "White"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryForegroundBrush\" Color=\"White\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 32,
+                "xml_path": "/*/*[23]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L32"
+              }
+            }
+          }
+        },
+        {
+          "key": "ButtonControlSecondaryForegroundDisabledBrush",
+          "declared_family_key": true,
+          "usage_status": "referenced_in_component_source",
+          "application_sites": [
+            {
+              "key": "ButtonControlSecondaryForegroundDisabledBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Setter",
+              "node_name": null,
+              "attribute": "Value",
+              "property": "Foreground",
+              "literal_expression": "{DynamicResource ButtonControlSecondaryForegroundDisabledBrush}",
+              "selector_chain": [
+                "Button.Secondary",
+                "^:disabled /template/ ContentPresenter"
+              ],
+              "design_preview_only": false,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 100,
+                "xml_path": "/*/*[5]/*[7]/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L100"
+              }
+            }
+          ],
+          "preview_sites": [],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryForegroundDisabledBrush",
+                "Color": "{StaticResource LightGray7}"
+              },
+              "color_expression": "{StaticResource LightGray7}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#B3BACB",
+                "chain": [
+                  "LightGray7"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryForegroundDisabledBrush",
+                  "Color": "{StaticResource LightGray7}"
+                },
+                "text": null,
+                "tail": "\n\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryForegroundDisabledBrush\" Color=\"{StaticResource LightGray7}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 33,
+                "xml_path": "/*/*[24]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L33"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryForegroundDisabledBrush",
+                "Color": "{StaticResource DarkGray9}"
+              },
+              "color_expression": "{StaticResource DarkGray9}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#9498A3",
+                "chain": [
+                  "DarkGray9"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryForegroundDisabledBrush",
+                  "Color": "{StaticResource DarkGray9}"
+                },
+                "text": null,
+                "tail": "\n\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryForegroundDisabledBrush\" Color=\"{StaticResource DarkGray9}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 33,
+                "xml_path": "/*/*[24]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L33"
+              }
+            }
+          }
+        },
+        {
+          "key": "DefaultBackgroundBrush",
+          "declared_family_key": false,
+          "usage_status": "preview_only_in_component_source",
+          "application_sites": [],
+          "preview_sites": [
+            {
+              "key": "DefaultBackgroundBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Border",
+              "node_name": null,
+              "attribute": "Background",
+              "property": "Background",
+              "literal_expression": "{DynamicResource DefaultBackgroundBrush}",
+              "selector_chain": [],
+              "design_preview_only": true,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 7,
+                "xml_path": "/*/*[1]/*/*[1]/*",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L7"
+              }
+            },
+            {
+              "key": "DefaultBackgroundBrush",
+              "reference_kind": "DynamicResource",
+              "node_type": "Border",
+              "node_name": null,
+              "attribute": "Background",
+              "property": "Background",
+              "literal_expression": "{DynamicResource DefaultBackgroundBrush}",
+              "selector_chain": [],
+              "design_preview_only": true,
+              "control_theme_context": [],
+              "source": {
+                "file": "Alta.Themes/Controls/Buttons/Button.axaml",
+                "line": 22,
+                "xml_path": "/*/*[1]/*/*[2]/*",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/Buttons/Button.axaml#L22"
+              }
+            }
+          ],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "DefaultBackgroundBrush",
+                "Color": "{StaticResource LightGray1}"
+              },
+              "color_expression": "{StaticResource LightGray1}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#F7F7F7",
+                "chain": [
+                  "LightGray1"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "DefaultBackgroundBrush",
+                  "Color": "{StaticResource LightGray1}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"DefaultBackgroundBrush\" Color=\"{StaticResource LightGray1}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 8,
+                "xml_path": "/*/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L8"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "attributes": {
+                "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "DefaultBackgroundBrush",
+                "Color": "{StaticResource DarkGray14}"
+              },
+              "color_expression": "{StaticResource DarkGray14}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#26282C",
+                "chain": [
+                  "DarkGray14"
+                ]
+              },
+              "definition": {
+                "tag": "{https://github.com/avaloniaui}SolidColorBrush",
+                "attributes": {
+                  "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "DefaultBackgroundBrush",
+                  "Color": "{StaticResource DarkGray14}"
+                },
+                "text": null,
+                "tail": "\n    ",
+                "children": []
+              },
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"DefaultBackgroundBrush\" Color=\"{StaticResource DarkGray14}\"/>",
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 8,
+                "xml_path": "/*/*[2]",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L8"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

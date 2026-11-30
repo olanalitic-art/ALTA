@@ -1,0 +1,20 @@
+{
+  "name": "ALTA Style Inspector AlphaTeams v0.1.0",
+  "id": "designlint-alta-inspector-alphateams-dev",
+  "api": "1.0.0",
+  "main": "dist/code.js",
+  "ui": "dist/ui.html",
+  "editorType": [
+    "figma",
+    "dev"
+  ],
+  "capabilities": ["inspect"],
+  "documentAccess": "dynamic-page",
+  "permissions": [
+    "teamlibrary"
+  ],
+  "networkAccess": {
+    "allowedDomains": ["https://raw.githubusercontent.com"],
+    "reasoning": "Чтение опубликованного справочника кистей Alta.Themes с GitHub при открытии и по Update."
+  }
+}
