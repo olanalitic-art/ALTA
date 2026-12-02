@@ -44,6 +44,8 @@ fitCanvas();
 document.fonts.ready.then(()=>{fitCanvas();drawWires();});
 window.addEventListener('resize',()=>{fitCanvas();drawWires();});
 
+// Вариант A: сквозная нумерация 1…14 — сверху вниз и слева направо по ходу сигнала.
+const orderA=['TEMP','OFFSET','ADD','TEMPLOG','LIMIT','GT','AUTO','FAULT','HEALTHY','PERMIT','DEMAND','FAN','IDLENOT','IDLE'];
 function selectNode(id){selectedNode=selectedNode===id?null:id;renderSelection();}
 function reachable(id,reverse){const found=new Set(),stack=[id];while(stack.length){const current=stack.pop();for(const [a,b] of edges){const source=reverse?b:a,target=reverse?a:b;if(source===current&&target!==id&&!found.has(target)){found.add(target);stack.push(target);}}}return found;}
 function renderSelection(){
@@ -55,7 +57,7 @@ function renderSelection(){
   el.classList.toggle('is-selected',chosen);el.classList.toggle('is-related',related);el.classList.toggle('is-muted',muted);el.setAttribute('aria-pressed',String(chosen));
   const number=numbered.indexOf(id)+1;
   el.querySelector('.execution-order')?.remove();
-  const displayNumber=number?(variant==='a'?hierarchyNumbers[id]:String(number)):'';
+  const displayNumber=number?(variant==='a'?String(orderA.indexOf(id)+1):String(number)):'';
   if(displayNumber){const badge=document.createElement('span');badge.className='execution-order';badge.textContent=displayNumber;badge.setAttribute('aria-hidden','true');el.append(badge);}
   el.setAttribute('aria-label',`${displayNumber?displayNumber+'. ':''}${byId[id].title}, ${byId[id].kind}`);
  });
