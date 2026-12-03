@@ -15572,6 +15572,715 @@
           }
         }
       ]
+    },
+    {
+      "developer_name": "ComboBox",
+      "style_rules": [
+        {
+          "selector": "ComboBox",
+          "selector_chain": [
+            "ComboBox"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/ComboBox.axaml",
+            "line": 59,
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L59"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource TextControlBackgroundBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 60,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L60"
+              }
+            },
+            {
+              "property": "BorderBrush",
+              "value": "{DynamicResource TextControlBorderBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 61,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L61"
+              }
+            },
+            {
+              "property": "Foreground",
+              "value": "{DynamicResource TextControlForegroundBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 62,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L62"
+              }
+            },
+            {
+              "property": "Padding",
+              "value": "8,4",
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 63,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L63"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "^:pointerover /template/ Border",
+          "selector_chain": [
+            "ComboBox",
+            "^:pointerover /template/ Border"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/ComboBox.axaml",
+            "line": 65,
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L65"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource TextControlBackgroundHoverBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 66,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L66"
+              }
+            },
+            {
+              "property": "BorderBrush",
+              "value": "{DynamicResource TextControlBorderHoverBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 67,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L67"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "^:focus /template/ Border",
+          "selector_chain": [
+            "ComboBox",
+            "^:focus /template/ Border"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/ComboBox.axaml",
+            "line": 70,
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L70"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource TextControlBackgroundFocusBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 71,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L71"
+              }
+            },
+            {
+              "property": "BorderBrush",
+              "value": "{DynamicResource TextControlBorderFocusBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 72,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L72"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "^:disabled",
+          "selector_chain": [
+            "ComboBox",
+            "^:disabled"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/ComboBox.axaml",
+            "line": 75,
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L75"
+          },
+          "setters": [
+            {
+              "property": "Foreground",
+              "value": "{DynamicResource TextControlForegroundDisabledBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 76,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L76"
+              }
+            }
+          ]
+        },
+        {
+          "selector": "^:disabled /template/ Border",
+          "selector_chain": [
+            "ComboBox",
+            "^:disabled /template/ Border"
+          ],
+          "control_theme_context": [],
+          "source": {
+            "file": "Alta.Themes/Controls/ComboBox.axaml",
+            "line": 78,
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L78"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource TextControlBackgroundDisabledBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 79,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L79"
+              }
+            },
+            {
+              "property": "BorderBrush",
+              "value": "{DynamicResource TextControlBorderDisabledBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 80,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L80"
+              }
+            }
+          ]
+        }
+      ],
+      "brushes": [
+        {
+          "key": "TextControlBackgroundBrush",
+          "usage_status": "referenced_in_closed_field_source_rules",
+          "application_sites": [
+            {
+              "property": "Background",
+              "selector_chain": [
+                "ComboBox"
+              ],
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 60,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L60"
+              }
+            }
+          ],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 81,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L81"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource DarkGray15}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#222225",
+                "chain": [
+                  "DarkGray15"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 81,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L81"
+              }
+            }
+          }
+        },
+        {
+          "key": "TextControlBorderBrush",
+          "usage_status": "referenced_in_closed_field_source_rules",
+          "application_sites": [
+            {
+              "property": "BorderBrush",
+              "selector_chain": [
+                "ComboBox"
+              ],
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 61,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L61"
+              }
+            }
+          ],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource LightGray6}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#CCD0DC",
+                "chain": [
+                  "LightGray6"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 88,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L88"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource DarkGray10}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#7D8394",
+                "chain": [
+                  "DarkGray10"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 88,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L88"
+              }
+            }
+          }
+        },
+        {
+          "key": "TextControlForegroundBrush",
+          "usage_status": "referenced_in_closed_field_source_rules",
+          "application_sites": [
+            {
+              "property": "Foreground",
+              "selector_chain": [
+                "ComboBox"
+              ],
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 62,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L62"
+              }
+            }
+          ],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource LightGray12}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#303646",
+                "chain": [
+                  "LightGray12"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 95,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L95"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 95,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L95"
+              }
+            }
+          }
+        },
+        {
+          "key": "TextControlBackgroundHoverBrush",
+          "usage_status": "referenced_in_closed_field_source_rules",
+          "application_sites": [
+            {
+              "property": "Background",
+              "selector_chain": [
+                "ComboBox",
+                "^:pointerover /template/ Border"
+              ],
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 66,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L66"
+              }
+            }
+          ],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 82,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L82"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource DarkGray15}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#222225",
+                "chain": [
+                  "DarkGray15"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 82,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L82"
+              }
+            }
+          }
+        },
+        {
+          "key": "TextControlBorderHoverBrush",
+          "usage_status": "referenced_in_closed_field_source_rules",
+          "application_sites": [
+            {
+              "property": "BorderBrush",
+              "selector_chain": [
+                "ComboBox",
+                "^:pointerover /template/ Border"
+              ],
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 67,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L67"
+              }
+            }
+          ],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource LightGray6}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#CCD0DC",
+                "chain": [
+                  "LightGray6"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 89,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L89"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource DarkBlue7}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#5684DD",
+                "chain": [
+                  "DarkBlue7"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 89,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L89"
+              }
+            }
+          }
+        },
+        {
+          "key": "TextControlBackgroundFocusBrush",
+          "usage_status": "referenced_in_closed_field_source_rules",
+          "application_sites": [
+            {
+              "property": "Background",
+              "selector_chain": [
+                "ComboBox",
+                "^:focus /template/ Border"
+              ],
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 71,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L71"
+              }
+            }
+          ],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 83,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L83"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource DarkGray15}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#222225",
+                "chain": [
+                  "DarkGray15"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 83,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L83"
+              }
+            }
+          }
+        },
+        {
+          "key": "TextControlBorderFocusBrush",
+          "usage_status": "referenced_in_closed_field_source_rules",
+          "application_sites": [
+            {
+              "property": "BorderBrush",
+              "selector_chain": [
+                "ComboBox",
+                "^:focus /template/ Border"
+              ],
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 72,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L72"
+              }
+            }
+          ],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource LightBlue9}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#4561DB",
+                "chain": [
+                  "LightBlue9"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 90,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L90"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource DarkBlue7}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#5684DD",
+                "chain": [
+                  "DarkBlue7"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 90,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L90"
+              }
+            }
+          }
+        },
+        {
+          "key": "TextControlForegroundDisabledBrush",
+          "usage_status": "referenced_in_closed_field_source_rules",
+          "application_sites": [
+            {
+              "property": "Foreground",
+              "selector_chain": [
+                "ComboBox",
+                "^:disabled"
+              ],
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 76,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L76"
+              }
+            }
+          ],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource LightGray7}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#B3BACB",
+                "chain": [
+                  "LightGray7"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 96,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L96"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource DarkGray10}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#7D8394",
+                "chain": [
+                  "DarkGray10"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 96,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L96"
+              }
+            }
+          }
+        },
+        {
+          "key": "TextControlBackgroundDisabledBrush",
+          "usage_status": "referenced_in_closed_field_source_rules",
+          "application_sites": [
+            {
+              "property": "Background",
+              "selector_chain": [
+                "ComboBox",
+                "^:disabled /template/ Border"
+              ],
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 79,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L79"
+              }
+            }
+          ],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource LightGray2}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#F4F6F6",
+                "chain": [
+                  "LightGray2"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 86,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L86"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource DarkGray12}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#3D414B",
+                "chain": [
+                  "DarkGray12"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 86,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L86"
+              }
+            }
+          }
+        },
+        {
+          "key": "TextControlBorderDisabledBrush",
+          "usage_status": "referenced_in_closed_field_source_rules",
+          "application_sites": [
+            {
+              "property": "BorderBrush",
+              "selector_chain": [
+                "ComboBox",
+                "^:disabled /template/ Border"
+              ],
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 80,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L80"
+              }
+            }
+          ],
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource LightGray4}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#EBECEF",
+                "chain": [
+                  "LightGray4"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 93,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L93"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource DarkGray12}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#3D414B",
+                "chain": [
+                  "DarkGray12"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 93,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L93"
+              }
+            }
+          }
+        }
+      ]
     }
   ],
   "shared": {
