@@ -25964,6 +25964,23 @@
             "brush_key": "TextControlBorderInvalidBrush",
             "resource_component": "TextBox"
           }
+        ],
+        "Loading": [
+          {
+            "property": "Background",
+            "brush_key": "TextControlBackgroundLoadingBrush",
+            "resource_component": "TextBox"
+          },
+          {
+            "property": "BorderBrush",
+            "brush_key": "TextControlBorderLoadingBrush",
+            "resource_component": "TextBox"
+          },
+          {
+            "property": "Foreground",
+            "brush_key": "TextControlForegroundDisabledBrush",
+            "resource_component": "ComboBox"
+          }
         ]
       }
     },
