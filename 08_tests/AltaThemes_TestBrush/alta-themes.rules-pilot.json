@@ -16281,6 +16281,127 @@
           }
         }
       ]
+    },
+    {
+      "developer_name": "ProgressBar",
+      "source_file": "Alta.Themes/Controls/ProgressBar.axaml",
+      "style_rules": [
+        {
+          "selector_chain": [
+            "ProgressBar"
+          ],
+          "source": {
+            "file": "Alta.Themes/Controls/ProgressBar.axaml",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ProgressBar.axaml"
+          },
+          "setters": [],
+          "note": "Catalog anchor for the custom ControlTheme."
+        },
+        {
+          "selector_chain": [
+            "ProgressBar",
+            "^ /template/ ProgressBar"
+          ],
+          "source": {
+            "file": "Alta.Themes/Controls/ProgressBar.axaml",
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ProgressBar.axaml"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource ProgressBarBackgroundBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ProgressBar.axaml",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ProgressBar.axaml"
+              }
+            },
+            {
+              "property": "Foreground",
+              "value": "{DynamicResource ProgressBarProgressBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ProgressBar.axaml",
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ProgressBar.axaml"
+              }
+            }
+          ]
+        }
+      ],
+      "brushes": [
+        {
+          "key": "ProgressBarBackgroundBrush",
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource LightGray4}",
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#EBECEF",
+                "chain": [
+                  "LightGray4"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 116,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L116"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource DarkGray11}",
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#585E6C",
+                "chain": [
+                  "DarkGray11"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 116,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L116"
+              }
+            }
+          }
+        },
+        {
+          "key": "ProgressBarProgressBrush",
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource LightBlue8}",
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#5F81FF",
+                "chain": [
+                  "LightBlue8"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 117,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L117"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource DarkBlue7}",
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#5684DD",
+                "chain": [
+                  "DarkBlue7"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 117,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L117"
+              }
+            }
+          }
+        }
+      ]
     }
   ],
   "shared": {
@@ -25696,6 +25817,23 @@
           [
             "ComboBox",
             "^:disabled /template/ Border"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "ProgressBar",
+      "figma_names": [
+        "AltaIDE/ProgressBar"
+      ],
+      "states": {
+        "": [
+          [
+            "ProgressBar"
+          ],
+          [
+            "ProgressBar",
+            "^ /template/ ProgressBar"
           ]
         ]
       }
