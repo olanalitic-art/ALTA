@@ -16402,6 +16402,129 @@
           }
         }
       ]
+    },
+    {
+      "developer_name": "DropdownOpen",
+      "source_file": "Alta.Themes/Controls/ComboBox.axaml",
+      "style_rules": [
+        {
+          "selector_chain": [
+            "DropdownOpen"
+          ],
+          "source": {
+            "file": "Alta.Themes/Controls/ComboBox.axaml",
+            "line": 83,
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L83"
+          },
+          "setters": [],
+          "note": "Catalog anchor for popup-only Figma asset."
+        },
+        {
+          "selector_chain": [
+            "ComboBox",
+            "^:dropdownopen /template/ Popup Border"
+          ],
+          "source": {
+            "file": "Alta.Themes/Controls/ComboBox.axaml",
+            "line": 83,
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L83"
+          },
+          "setters": [
+            {
+              "property": "Background",
+              "value": "{DynamicResource DropdownBackgroundBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 84,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L84"
+              }
+            },
+            {
+              "property": "BorderBrush",
+              "value": "{DynamicResource DropdownBorderBrush}",
+              "source": {
+                "file": "Alta.Themes/Controls/ComboBox.axaml",
+                "line": 85,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Controls/ComboBox.axaml#L85"
+              }
+            }
+          ]
+        }
+      ],
+      "brushes": [
+        {
+          "key": "DropdownBackgroundBrush",
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "White",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 105,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L105"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "{StaticResource DarkGray13}",
+              "opacity_expression": null,
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#2E3136",
+                "chain": [
+                  "DarkGray13"
+                ]
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 105,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L105"
+              }
+            }
+          }
+        },
+        {
+          "key": "DropdownBorderBrush",
+          "themes": {
+            "Light": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "Black",
+              "opacity_expression": "0.2",
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#000000",
+                "chain": []
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Light/Brushes.axaml",
+                "line": 110,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L110"
+              }
+            },
+            "Dark": {
+              "resource_type": "SolidColorBrush",
+              "color_expression": "White",
+              "opacity_expression": "0.2",
+              "resolved_color": {
+                "status": "resolved",
+                "value": "#FFFFFF",
+                "chain": []
+              },
+              "source": {
+                "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
+                "line": 110,
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L110"
+              }
+            }
+          }
+        }
+      ]
     }
   ],
   "shared": {
@@ -25834,6 +25957,23 @@
           [
             "ProgressBar",
             "^ /template/ ProgressBar"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "DropdownOpen",
+      "figma_names": [
+        "AltaIDE/DropdownOpen"
+      ],
+      "states": {
+        "": [
+          [
+            "DropdownOpen"
+          ],
+          [
+            "ComboBox",
+            "^:dropdownopen /template/ Popup Border"
           ]
         ]
       }
