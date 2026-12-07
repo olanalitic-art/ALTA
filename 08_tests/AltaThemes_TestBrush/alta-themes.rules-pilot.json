@@ -25950,6 +25950,20 @@
             "brush_key": "TextControlBorderInvalidBrush",
             "resource_component": "TextBox"
           }
+        ],
+        "Hover_Invalid": [
+          {
+            "property": "BorderBrush",
+            "brush_key": "TextControlBorderInvalidBrush",
+            "resource_component": "TextBox"
+          }
+        ],
+        "Focused_Invalid": [
+          {
+            "property": "BorderBrush",
+            "brush_key": "TextControlBorderInvalidBrush",
+            "resource_component": "TextBox"
+          }
         ]
       }
     },
