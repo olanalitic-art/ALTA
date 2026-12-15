@@ -25949,6 +25949,16 @@
             "property": "BorderBrush",
             "brush_key": "TextControlBorderInvalidBrush",
             "resource_component": "TextBox"
+          },
+          {
+            "property": "Background",
+            "brush_key": "TextControlBackgroundBrush",
+            "resource_component": "ComboBox"
+          },
+          {
+            "property": "Foreground",
+            "brush_key": "TextControlForegroundBrush",
+            "resource_component": "ComboBox"
           }
         ],
         "Hover_Invalid": [
