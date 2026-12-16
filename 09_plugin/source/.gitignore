@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+dist/
+install/
+install-stable/
+install-test/
+inbox/
+mapping/catalog-drafts/
+*.zip
+.env*
