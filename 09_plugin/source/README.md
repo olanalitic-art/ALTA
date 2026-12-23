@@ -43,3 +43,7 @@
 В настольной Figma распаковать ZIP и выбрать manifest.json через Plugins → Development → Import plugin from manifest. Для обычного использования коллегам достаточно стабильной сборки. Update обновляет JSON по адресу в сборке. Для изменения кода требуется новая сборка.
 
 Старые адреса описаны в [карте справочников](docs/catalogs.md). Для проверки изменений используем [демо в Figma](https://www.figma.com/design/axdKFZbeqNIfskP18KDs32/?node-id=205222-232).
+
+## Выпуск новой сборки
+
+Для двух архивов из общих исходников запустить из `plugin/` команду `node scripts/build-release.mjs`. Она сохраняет готовые комплекты в `plugin/dist/releases/`; подробнее — в [техническом README](plugin/README.md).
