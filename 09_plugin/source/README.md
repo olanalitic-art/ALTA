@@ -12,7 +12,6 @@
 | `install-stable/` | Готовый Плагин ALTA, точка входа `manifest.json`. |
 | `install-test/` | Готовый Test — Плагин ALTA, точка входа `manifest.json`. |
 | `AGENTS.md` | [Правила для ИИ-помощника](AGENTS.md). |
-| `docs/registry.md` | [Реестр компонентов](docs/registry.md). |
 | `docs/decisions.md` | [Журнал решений](docs/decisions.md). |
 | `mapping/` | Локальные черновики и материалы сверки. |
 | `inbox/` | Входящие материалы и архив прежних версий. |
