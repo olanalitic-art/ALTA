@@ -2611,33 +2611,33 @@
               "resource_type": "SolidColorBrush",
               "attributes": {
                 "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundDisabledBrush",
-                "Color": "{StaticResource LightGray3}"
+                "Color": "{StaticResource LightGray6}"
               },
-              "color_expression": "{StaticResource LightGray3}",
+              "color_expression": "{StaticResource LightGray6}",
               "opacity_expression": null,
               "resolved_color": {
                 "status": "resolved",
-                "value": "#F3F4F7",
+                "value": "#CCD0DC",
                 "chain": [
-                  "LightGray3"
+                  "LightGray6"
                 ]
               },
               "definition": {
                 "tag": "{https://github.com/avaloniaui}SolidColorBrush",
                 "attributes": {
                   "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBackgroundDisabledBrush",
-                  "Color": "{StaticResource LightGray3}"
+                  "Color": "{StaticResource LightGray6}"
                 },
                 "text": null,
                 "tail": "\n    ",
                 "children": []
               },
-              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBackgroundDisabledBrush\" Color=\"{StaticResource LightGray3}\"/>",
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBackgroundDisabledBrush\" Color=\"{StaticResource LightGray6}\"/>",
               "source": {
                 "file": "Alta.Themes/Variants/Light/Brushes.axaml",
                 "line": 26,
                 "xml_path": "/*/*[17]",
-                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L26"
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L26"
               }
             },
             "Dark": {
@@ -3067,33 +3067,33 @@
               "resource_type": "SolidColorBrush",
               "attributes": {
                 "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderDisabledBrush",
-                "Color": "{StaticResource LightGray5}"
+                "Color": "{StaticResource LightGray7}"
               },
-              "color_expression": "{StaticResource LightGray5}",
+              "color_expression": "{StaticResource LightGray7}",
               "opacity_expression": null,
               "resolved_color": {
                 "status": "resolved",
-                "value": "#E2E4EB",
+                "value": "#B3BACB",
                 "chain": [
-                  "LightGray5"
+                  "LightGray7"
                 ]
               },
               "definition": {
                 "tag": "{https://github.com/avaloniaui}SolidColorBrush",
                 "attributes": {
                   "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ButtonControlSecondaryBorderDisabledBrush",
-                  "Color": "{StaticResource LightGray5}"
+                  "Color": "{StaticResource LightGray7}"
                 },
                 "text": null,
                 "tail": "\n    ",
                 "children": []
               },
-              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBorderDisabledBrush\" Color=\"{StaticResource LightGray5}\"/>",
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ButtonControlSecondaryBorderDisabledBrush\" Color=\"{StaticResource LightGray7}\"/>",
               "source": {
                 "file": "Alta.Themes/Variants/Light/Brushes.axaml",
                 "line": 31,
                 "xml_path": "/*/*[22]",
-                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L31"
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L31"
               }
             },
             "Dark": {
@@ -5130,33 +5130,33 @@
               "resource_type": "SolidColorBrush",
               "attributes": {
                 "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "TextControlBackgroundDisabledBrush",
-                "Color": "{StaticResource LightGray2}"
+                "Color": "{StaticResource LightGray4}"
               },
-              "color_expression": "{StaticResource LightGray2}",
+              "color_expression": "{StaticResource LightGray4}",
               "opacity_expression": null,
               "resolved_color": {
                 "status": "resolved",
-                "value": "#F4F6F6",
+                "value": "#EBECEF",
                 "chain": [
-                  "LightGray2"
+                  "LightGray4"
                 ]
               },
               "definition": {
                 "tag": "{https://github.com/avaloniaui}SolidColorBrush",
                 "attributes": {
                   "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "TextControlBackgroundDisabledBrush",
-                  "Color": "{StaticResource LightGray2}"
+                  "Color": "{StaticResource LightGray4}"
                 },
                 "text": null,
                 "tail": "\n\n    ",
                 "children": []
               },
-              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"TextControlBackgroundDisabledBrush\" Color=\"{StaticResource LightGray2}\"/>",
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"TextControlBackgroundDisabledBrush\" Color=\"{StaticResource LightGray4}\"/>",
               "source": {
                 "file": "Alta.Themes/Variants/Light/Brushes.axaml",
                 "line": 86,
                 "xml_path": "/*/*[67]",
-                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L86"
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L86"
               }
             },
             "Dark": {
@@ -11387,66 +11387,66 @@
               "resource_type": "SolidColorBrush",
               "attributes": {
                 "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOffBackgroundDisabledBrush",
-                "Color": "{StaticResource LightGray3}"
+                "Color": "{StaticResource LightGray4}"
               },
-              "color_expression": "{StaticResource LightGray3}",
+              "color_expression": "{StaticResource LightGray4}",
               "opacity_expression": null,
               "resolved_color": {
                 "status": "resolved",
-                "value": "#F3F4F7",
+                "value": "#EBECEF",
                 "chain": [
-                  "LightGray3"
+                  "LightGray4"
                 ]
               },
               "definition": {
                 "tag": "{https://github.com/avaloniaui}SolidColorBrush",
                 "attributes": {
                   "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOffBackgroundDisabledBrush",
-                  "Color": "{StaticResource LightGray3}"
+                  "Color": "{StaticResource LightGray4}"
                 },
                 "text": null,
                 "tail": "\n    \n    ",
                 "children": []
               },
-              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOffBackgroundDisabledBrush\" Color=\"{StaticResource LightGray3}\"/>",
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOffBackgroundDisabledBrush\" Color=\"{StaticResource LightGray4}\"/>",
               "source": {
                 "file": "Alta.Themes/Variants/Light/Brushes.axaml",
                 "line": 44,
                 "xml_path": "/*/*[33]",
-                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L44"
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L44"
               }
             },
             "Dark": {
               "resource_type": "SolidColorBrush",
               "attributes": {
                 "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOffBackgroundDisabledBrush",
-                "Color": "{StaticResource DarkGray11}"
+                "Color": "{StaticResource DarkGray12}"
               },
-              "color_expression": "{StaticResource DarkGray11}",
+              "color_expression": "{StaticResource DarkGray12}",
               "opacity_expression": null,
               "resolved_color": {
                 "status": "resolved",
-                "value": "#585E6C",
+                "value": "#3D414B",
                 "chain": [
-                  "DarkGray11"
+                  "DarkGray12"
                 ]
               },
               "definition": {
                 "tag": "{https://github.com/avaloniaui}SolidColorBrush",
                 "attributes": {
                   "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOffBackgroundDisabledBrush",
-                  "Color": "{StaticResource DarkGray11}"
+                  "Color": "{StaticResource DarkGray12}"
                 },
                 "text": null,
                 "tail": "\n    \n    ",
                 "children": []
               },
-              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOffBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>",
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOffBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray12}\"/>",
               "source": {
                 "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
                 "line": 44,
                 "xml_path": "/*/*[33]",
-                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L44"
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Dark/Brushes.axaml#L44"
               }
             }
           }
@@ -11698,33 +11698,33 @@
               "resource_type": "SolidColorBrush",
               "attributes": {
                 "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOffOuterCircleFocusBrush",
-                "Color": "{StaticResource LightBlue9}"
+                "Color": "{StaticResource LightBlue8}"
               },
-              "color_expression": "{StaticResource LightBlue9}",
+              "color_expression": "{StaticResource LightBlue8}",
               "opacity_expression": null,
               "resolved_color": {
                 "status": "resolved",
-                "value": "#4561DB",
+                "value": "#5F81FF",
                 "chain": [
-                  "LightBlue9"
+                  "LightBlue8"
                 ]
               },
               "definition": {
                 "tag": "{https://github.com/avaloniaui}SolidColorBrush",
                 "attributes": {
                   "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOffOuterCircleFocusBrush",
-                  "Color": "{StaticResource LightBlue9}"
+                  "Color": "{StaticResource LightBlue8}"
                 },
                 "text": null,
                 "tail": "\n    ",
                 "children": []
               },
-              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOffOuterCircleFocusBrush\" Color=\"{StaticResource LightBlue9}\"/>",
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOffOuterCircleFocusBrush\" Color=\"{StaticResource LightBlue8}\"/>",
               "source": {
                 "file": "Alta.Themes/Variants/Light/Brushes.axaml",
                 "line": 40,
                 "xml_path": "/*/*[29]",
-                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L40"
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L40"
               }
             },
             "Dark": {
@@ -11990,33 +11990,33 @@
               "resource_type": "SolidColorBrush",
               "attributes": {
                 "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOnBackgroundBrush",
-                "Color": "{StaticResource LightBlue9}"
+                "Color": "{StaticResource LightBlue8}"
               },
-              "color_expression": "{StaticResource LightBlue9}",
+              "color_expression": "{StaticResource LightBlue8}",
               "opacity_expression": null,
               "resolved_color": {
                 "status": "resolved",
-                "value": "#4561DB",
+                "value": "#5F81FF",
                 "chain": [
-                  "LightBlue9"
+                  "LightBlue8"
                 ]
               },
               "definition": {
                 "tag": "{https://github.com/avaloniaui}SolidColorBrush",
                 "attributes": {
                   "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOnBackgroundBrush",
-                  "Color": "{StaticResource LightBlue9}"
+                  "Color": "{StaticResource LightBlue8}"
                 },
                 "text": null,
                 "tail": "\n    ",
                 "children": []
               },
-              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOnBackgroundBrush\" Color=\"{StaticResource LightBlue9}\"/>",
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOnBackgroundBrush\" Color=\"{StaticResource LightBlue8}\"/>",
               "source": {
                 "file": "Alta.Themes/Variants/Light/Brushes.axaml",
                 "line": 49,
                 "xml_path": "/*/*[37]",
-                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L49"
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L49"
               }
             },
             "Dark": {
@@ -12121,33 +12121,33 @@
               "resource_type": "SolidColorBrush",
               "attributes": {
                 "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOnBackgroundDisabledBrush",
-                "Color": "{StaticResource DarkGray11}"
+                "Color": "{StaticResource DarkGray12}"
               },
-              "color_expression": "{StaticResource DarkGray11}",
+              "color_expression": "{StaticResource DarkGray12}",
               "opacity_expression": null,
               "resolved_color": {
                 "status": "resolved",
-                "value": "#585E6C",
+                "value": "#3D414B",
                 "chain": [
-                  "DarkGray11"
+                  "DarkGray12"
                 ]
               },
               "definition": {
                 "tag": "{https://github.com/avaloniaui}SolidColorBrush",
                 "attributes": {
                   "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOnBackgroundDisabledBrush",
-                  "Color": "{StaticResource DarkGray11}"
+                  "Color": "{StaticResource DarkGray12}"
                 },
                 "text": null,
                 "tail": "\n\n    ",
                 "children": []
               },
-              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOnBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>",
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOnBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray12}\"/>",
               "source": {
                 "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
                 "line": 51,
                 "xml_path": "/*/*[39]",
-                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L51"
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Dark/Brushes.axaml#L51"
               }
             }
           }
@@ -12186,33 +12186,33 @@
               "resource_type": "SolidColorBrush",
               "attributes": {
                 "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOnBackgroundHoverBrush",
-                "Color": "{StaticResource LightBlue12}"
+                "Color": "{StaticResource LightBlue11}"
               },
-              "color_expression": "{StaticResource LightBlue12}",
+              "color_expression": "{StaticResource LightBlue11}",
               "opacity_expression": null,
               "resolved_color": {
                 "status": "resolved",
-                "value": "#121F7A",
+                "value": "#1E2F93",
                 "chain": [
-                  "LightBlue12"
+                  "LightBlue11"
                 ]
               },
               "definition": {
                 "tag": "{https://github.com/avaloniaui}SolidColorBrush",
                 "attributes": {
                   "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOnBackgroundHoverBrush",
-                  "Color": "{StaticResource LightBlue12}"
+                  "Color": "{StaticResource LightBlue11}"
                 },
                 "text": null,
                 "tail": "\n    ",
                 "children": []
               },
-              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOnBackgroundHoverBrush\" Color=\"{StaticResource LightBlue12}\"/>",
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOnBackgroundHoverBrush\" Color=\"{StaticResource LightBlue11}\"/>",
               "source": {
                 "file": "Alta.Themes/Variants/Light/Brushes.axaml",
                 "line": 50,
                 "xml_path": "/*/*[38]",
-                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L50"
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L50"
               }
             },
             "Dark": {
@@ -12359,33 +12359,33 @@
               "resource_type": "SolidColorBrush",
               "attributes": {
                 "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOnOuterCircleFocusBrush",
-                "Color": "{StaticResource LightBlue12}"
+                "Color": "{StaticResource LightBlue10}"
               },
-              "color_expression": "{StaticResource LightBlue12}",
+              "color_expression": "{StaticResource LightBlue10}",
               "opacity_expression": null,
               "resolved_color": {
                 "status": "resolved",
-                "value": "#121F7A",
+                "value": "#2F46B7",
                 "chain": [
-                  "LightBlue12"
+                  "LightBlue10"
                 ]
               },
               "definition": {
                 "tag": "{https://github.com/avaloniaui}SolidColorBrush",
                 "attributes": {
                   "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "RadioButtonOnOuterCircleFocusBrush",
-                  "Color": "{StaticResource LightBlue12}"
+                  "Color": "{StaticResource LightBlue10}"
                 },
                 "text": null,
                 "tail": "\n    ",
                 "children": []
               },
-              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOnOuterCircleFocusBrush\" Color=\"{StaticResource LightBlue12}\"/>",
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"RadioButtonOnOuterCircleFocusBrush\" Color=\"{StaticResource LightBlue10}\"/>",
               "source": {
                 "file": "Alta.Themes/Variants/Light/Brushes.axaml",
                 "line": 46,
                 "xml_path": "/*/*[34]",
-                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L46"
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L46"
               }
             },
             "Dark": {
@@ -15100,33 +15100,33 @@
               "resource_type": "SolidColorBrush",
               "attributes": {
                 "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ToggleActiveBackgroundBrush",
-                "Color": "{StaticResource LightBlue9}"
+                "Color": "{StaticResource LightBlue8}"
               },
-              "color_expression": "{StaticResource LightBlue9}",
+              "color_expression": "{StaticResource LightBlue8}",
               "opacity_expression": null,
               "resolved_color": {
                 "status": "resolved",
-                "value": "#4561DB",
+                "value": "#5F81FF",
                 "chain": [
-                  "LightBlue9"
+                  "LightBlue8"
                 ]
               },
               "definition": {
                 "tag": "{https://github.com/avaloniaui}SolidColorBrush",
                 "attributes": {
                   "{http://schemas.microsoft.com/winfx/2006/xaml}Key": "ToggleActiveBackgroundBrush",
-                  "Color": "{StaticResource LightBlue9}"
+                  "Color": "{StaticResource LightBlue8}"
                 },
                 "text": null,
                 "tail": "\n    ",
                 "children": []
               },
-              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ToggleActiveBackgroundBrush\" Color=\"{StaticResource LightBlue9}\"/>",
+              "xml": "<SolidColorBrush xmlns=\"https://github.com/avaloniaui\" xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\" x:Key=\"ToggleActiveBackgroundBrush\" Color=\"{StaticResource LightBlue8}\"/>",
               "source": {
                 "file": "Alta.Themes/Variants/Light/Brushes.axaml",
                 "line": 55,
                 "xml_path": "/*/*[41]",
-                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L55"
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L55"
               }
             },
             "Dark": {
@@ -16192,19 +16192,19 @@
           "themes": {
             "Light": {
               "resource_type": "SolidColorBrush",
-              "color_expression": "{StaticResource LightGray2}",
+              "color_expression": "{StaticResource LightGray4}",
               "opacity_expression": null,
               "resolved_color": {
                 "status": "resolved",
-                "value": "#F4F6F6",
+                "value": "#EBECEF",
                 "chain": [
-                  "LightGray2"
+                  "LightGray4"
                 ]
               },
               "source": {
                 "file": "Alta.Themes/Variants/Light/Brushes.axaml",
                 "line": 86,
-                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L86"
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L86"
               }
             },
             "Dark": {
@@ -16332,18 +16332,18 @@
           "themes": {
             "Light": {
               "resource_type": "SolidColorBrush",
-              "color_expression": "{StaticResource LightGray4}",
+              "color_expression": "{StaticResource LightGray5}",
               "resolved_color": {
                 "status": "resolved",
-                "value": "#EBECEF",
+                "value": "#E2E4EB",
                 "chain": [
-                  "LightGray4"
+                  "LightGray5"
                 ]
               },
               "source": {
                 "file": "Alta.Themes/Variants/Light/Brushes.axaml",
                 "line": 116,
-                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L116"
+                "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L116"
               }
             },
             "Dark": {
@@ -20279,7 +20279,7 @@
             "file": "Alta.Themes/Variants/Light/Brushes.axaml",
             "line": 26,
             "xml_path": "/*/*[17]",
-            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L26"
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L26"
           }
         ]
       },
@@ -20364,7 +20364,7 @@
             "file": "Alta.Themes/Variants/Light/Brushes.axaml",
             "line": 31,
             "xml_path": "/*/*[22]",
-            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L31"
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L31"
           }
         ]
       },
@@ -24433,7 +24433,7 @@
             "file": "Alta.Themes/Variants/Light/Brushes.axaml",
             "line": 116,
             "xml_path": "/*/*[87]",
-            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L116"
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L116"
           }
         ]
       },
@@ -24546,13 +24546,13 @@
             "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
             "line": 44,
             "xml_path": "/*/*[33]",
-            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L44"
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Dark/Brushes.axaml#L44"
           },
           {
             "file": "Alta.Themes/Variants/Light/Brushes.axaml",
             "line": 44,
             "xml_path": "/*/*[33]",
-            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L44"
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L44"
           }
         ]
       },
@@ -24603,7 +24603,7 @@
             "file": "Alta.Themes/Variants/Light/Brushes.axaml",
             "line": 40,
             "xml_path": "/*/*[29]",
-            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L40"
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L40"
           }
         ]
       },
@@ -24654,7 +24654,7 @@
             "file": "Alta.Themes/Variants/Light/Brushes.axaml",
             "line": 49,
             "xml_path": "/*/*[37]",
-            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L49"
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L49"
           }
         ]
       },
@@ -24665,7 +24665,7 @@
             "file": "Alta.Themes/Variants/Dark/Brushes.axaml",
             "line": 51,
             "xml_path": "/*/*[39]",
-            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml#L51"
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Dark/Brushes.axaml#L51"
           },
           {
             "file": "Alta.Themes/Variants/Light/Brushes.axaml",
@@ -24688,7 +24688,7 @@
             "file": "Alta.Themes/Variants/Light/Brushes.axaml",
             "line": 50,
             "xml_path": "/*/*[38]",
-            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L50"
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L50"
           }
         ]
       },
@@ -24722,7 +24722,7 @@
             "file": "Alta.Themes/Variants/Light/Brushes.axaml",
             "line": 46,
             "xml_path": "/*/*[34]",
-            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L46"
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L46"
           }
         ]
       },
@@ -24835,7 +24835,7 @@
             "file": "Alta.Themes/Variants/Light/Brushes.axaml",
             "line": 86,
             "xml_path": "/*/*[67]",
-            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L86"
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L86"
           }
         ]
       },
@@ -25107,7 +25107,7 @@
             "file": "Alta.Themes/Variants/Light/Brushes.axaml",
             "line": 55,
             "xml_path": "/*/*[41]",
-            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Light/Brushes.axaml#L55"
+            "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml#L55"
           }
         ]
       },
@@ -25779,9 +25779,9 @@
       "path": "Alta.Themes/Variants/Dark/Brushes.axaml",
       "encoding": "utf-8",
       "byte_count": 13108,
-      "sha256": "5881752517f4c3f2dd71438d58624652e4c8f5a28799336ad6ad6702759e8caf",
-      "content": "<ResourceDictionary xmlns=\"https://github.com/avaloniaui\"\n                    xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\">\n\n    <ResourceDictionary.MergedDictionaries>\n        <ResourceInclude Source=\"avares://Alta.Themes/Colors.axaml\"/>\n    </ResourceDictionary.MergedDictionaries>\n\n    <SolidColorBrush x:Key=\"DefaultBackgroundBrush\" Color=\"{StaticResource DarkGray14}\"/>\n    <SolidColorBrush x:Key=\"DefaultFocusBorderBrush\" Color=\"{StaticResource DarkBlue9}\"/>\n\n    <!-- Button Controls -->\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundHoverBrush\" Color=\"{StaticResource DarkBlue9}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundPressedBrush\" Color=\"{StaticResource DarkBlue12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundLoadingBrush\" Color=\"{StaticResource DarkBlue12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundHoverBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundPressedBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundDisabledBrush\" Color=\"{StaticResource DarkGray7}\"/>\n\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundBrush\" Color=\"{StaticResource DarkGray13}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundHoverBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundPressedBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundLoadingBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderHoverBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderPressedBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderLoadingBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryForegroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryForegroundDisabledBrush\" Color=\"{StaticResource DarkGray9}\"/>\n\n    <!-- Radio Button -->\n    <SolidColorBrush x:Key=\"RadioButtonInnerCircleBrush\" Color=\"{StaticResource DarkGray15}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonInnerCircleDisabledBrush\" Color=\"{StaticResource DarkGray13}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleHoverBrush\" Color=\"{StaticResource DarkGray6}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleFocusBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleInvalidBrush\" Color=\"{StaticResource DarkRed7}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleDisabledBrush\" Color=\"{StaticResource DarkGray6}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffBackgroundBrush\" Color=\"{StaticResource DarkGray15}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    \n    <SolidColorBrush x:Key=\"RadioButtonOnOuterCircleFocusBrush\" Color=\"{StaticResource DarkBlue9}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnOuterCircleInvalidBrush\" Color=\"{StaticResource DarkRed7}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnOuterCircleDisabledBrush\" Color=\"{StaticResource DarkGray8}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnBackgroundBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnBackgroundHoverBrush\" Color=\"{StaticResource DarkBlue9}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>\n\n    <!-- Toggle -->\n    <SolidColorBrush x:Key=\"ToggleInactiveBackgroundBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"ToggleActiveBackgroundBrush\" Color=\"{StaticResource DarkBlue6}\"/>\n    <SolidColorBrush x:Key=\"ToggleDisabledBackgroundBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ToggleCircleBackgroundBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ToggleCircleBorderBrush\" Color=\"{StaticResource DarkGray10}\"/>\n\n    <!-- CheckBox -->\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBackgroundBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderHoverBrush\" Color=\"{StaticResource DarkGray8}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderPressedBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderInvalidBrush\" Color=\"{StaticResource DarkRed7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>\n\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBorderPressedBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBorderInvalidBrush\" Color=\"{StaticResource DarkRed7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBorderDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundHoverBrush\" Color=\"{StaticResource DarkBlue9}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundPressedBrush\" Color=\"{StaticResource DarkBlue9}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundInvalidBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedGlyphBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedGlyphDisabledBrush\" Color=\"{StaticResource DarkGray10}\"/>\n\n\t<!-- Text Controls -->\n    <SolidColorBrush x:Key=\"TextControlBackgroundBrush\" Color=\"{StaticResource DarkGray15}\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundHoverBrush\" Color=\"{StaticResource DarkGray15}\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundFocusBrush\" Color=\"{StaticResource DarkGray15}\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundInvalidBrush\" Color=\"{StaticResource DarkGray15}\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundLoadingBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray12}\"/>\n\n    <SolidColorBrush x:Key=\"TextControlBorderBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderHoverBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderFocusBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderInvalidBrush\" Color=\"{StaticResource DarkRed11}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderLoadingBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderDisabledBrush\" Color=\"{StaticResource DarkGray12}\"/>\n\n    <SolidColorBrush x:Key=\"TextControlForegroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"TextControlForegroundDisabledBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"TextControlPlaceholderForegroundBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"TextControlHintForegroundBrush\" Color=\"{StaticResource DarkGray9}\"/>\n\n    <!-- Icons -->\n    <SolidColorBrush x:Key=\"GlyphBrush\" Color=\"{StaticResource DarkGray8}\"/>\n    <SolidColorBrush x:Key=\"ChevroneGlyphBrush\" Color=\"{StaticResource DarkGray9}\"/>\n\n    <!-- Dropdown/Menu -->\n    <SolidColorBrush x:Key=\"DropdownBackgroundBrush\" Color=\"{StaticResource DarkGray13}\"/>\n    <SolidColorBrush x:Key=\"DropdownHoverBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"DropdownPressedBrush\" Color=\"{StaticResource DarkGray14}\"/>\n    <SolidColorBrush x:Key=\"DropdownSelectedBrush\" Color=\"{StaticResource DarkBlue12}\"/>\n    <SolidColorBrush x:Key=\"DropdownSelectedHoverBrush\" Color=\"{StaticResource DarkBlue10}\"/>\n    <SolidColorBrush x:Key=\"DropdownBorderBrush\" Color=\"White\" Opacity=\"0.2\"/>\n\n    <!-- ScrollBar -->\n    <SolidColorBrush x:Key=\"ScrollBarThumbBrush\" Color=\"{StaticResource DarkGray10}\"/>\n\n    <!-- ProgressBar -->\n    <SolidColorBrush x:Key=\"ProgressBarBackgroundBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ProgressBarProgressBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"ProgressBarTextForegroundBrush\" Color=\"{StaticResource DarkGray7}\"/>\n    <SolidColorBrush x:Key=\"ProgressBarHintTextForegroundBrush\" Color=\"{StaticResource DarkGray10}\"/>\n\n    <!-- Separator -->\n    <SolidColorBrush x:Key=\"SeparatorBrush\" Color=\"{StaticResource DarkGray11}\"/>\n\n    <!-- ToolTip -->\n    <SolidColorBrush x:Key=\"ToolTipBackgroundBrush\" Color=\"{StaticResource DarkGray14}\"/>\n    <SolidColorBrush x:Key=\"ToolTipBorderBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"ToolTipTextForegroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ToolTipHintTextForegroundBrush\" Color=\"{StaticResource DarkGray6}\"/>\n\n    <LinearGradientBrush x:Key=\"MainWindowTitleBackgroundBrush\">\n        <GradientStop Color=\"#690C4C\" Offset=\"0.0\" />\n        <GradientStop Color=\"#1F4EA7\" Offset=\"0.5\" />\n        <GradientStop Color=\"#0A1557\" Offset=\"1.0\" />\n    </LinearGradientBrush>\n    <SolidColorBrush x:Key=\"MainWindowTitleForegroundBrush\" Color=\"White\"/>\n\n\t<!-- Lines -->\n    <VisualBrush x:Key=\"WavyUnderlineErrorBrush\" TileMode=\"Tile\" DestinationRect=\"0, 0, 8, 14\">\n        <VisualBrush.Visual>\n            <Canvas Width=\"12\" Height=\"5\">\n                <Path Data=\"M0,3 Q3,6 6,3 Q9,0 12,3\"\n                      Stroke=\"#EE5580\"\n                      StrokeThickness=\"2\"\n                      StrokeLineCap=\"Round\"\n                      StrokeJoin=\"Round\"/>\n            </Canvas>\n        </VisualBrush.Visual>\n    </VisualBrush>\n\n\t<!-- Dock -->\n    <SolidColorBrush x:Key=\"DockApplicationAccentBrush\" Color=\"{StaticResource DarkGray13}\" />\n    <SolidColorBrush x:Key=\"DockThemeBackgroundBrush\" Color=\"{StaticResource DarkGray13}\" />\n    <SolidColorBrush x:Key=\"DockThemeBorderLowBrush\" Color=\"{StaticResource DarkGray11}\" />\n\n    <!-- TextEditor -->\n    <StaticResource x:Key=\"TextEditorBackgroundBrush\" ResourceKey=\"DefaultBackgroundBrush\"/>\n\n    <!-- TreeDataGrid -->\n    <StaticResource x:Key=\"TreeDataGridRowBackgroundBrush\" ResourceKey=\"DefaultBackgroundBrush\" />\n    <StaticResource x:Key=\"TreeDataGridAltRowBackgroundBrush\" ResourceKey=\"DefaultBackgroundBrush\" />\n    <SolidColorBrush x:Key=\"TreeDataGridForegroundBrush\" Color=\"{StaticResource DarkGray7}\" />\n\n    <SolidColorBrush x:Key=\"TreeDataGridGridLinesBrush\" Color=\"Transparent\" /> <!-- Make default lines transparent so we draw correct lines ourselves -->\n    <SolidColorBrush x:Key=\"TreeDataGridSeparatorBrush\" Color=\"{StaticResource DarkGray12}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBrush\" Color=\"{StaticResource DarkGray13}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBackgroundPointerOverBrush\" Color=\"{StaticResource DarkGray13}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBackgroundPressedBrush\" Color=\"{StaticResource DarkGray13}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBorderBrushPointerOverBrush\" Color=\"{StaticResource DarkGray12}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBorderBrushPressedBrush\" Color=\"{StaticResource DarkGray12}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderForegroundPointerOverBrush\" Color=\"{StaticResource DarkGray7}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderForegroundPressedBrush\" Color=\"{StaticResource DarkGray7}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridSelectedCellBackgroundBrush\" Color=\"{StaticResource DarkBlue13}\" />\n\n    <!-- AutoCompletion -->\n    <StaticResource x:Key=\"CompletionWindowBackground\" ResourceKey=\"DefaultBackgroundBrush\"/>\n    <SolidColorBrush x:Key=\"CompletionWindowSelectedItemBackground\" Color=\"{StaticResource DarkBlue13}\"/>\n    <SolidColorBrush x:Key=\"CompletionWindowHintBackground\" Color=\"#3D414B\"/>\n    <SolidColorBrush x:Key=\"CompletionWindowLabelDescriptionForeground\" Color=\"{StaticResource LightGray8}\"/>\n    <SolidColorBrush x:Key=\"AutoCompleteBoxSuggestionsListBorderBrush\" Color=\"Black\" Opacity=\"0.36\"/>\n\n    <!-- TabView -->\n    <StaticResource x:Key=\"TabViewBackgroundBrush\" ResourceKey=\"DefaultBackgroundBrush\"/>\n\n\t<!-- ToolBar -->\n\t<SolidColorBrush x:Key=\"ToolBarButtonPressedBackgroundBrush\" Color=\"Transparent\"/>\n\n</ResourceDictionary>\n",
-      "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73/Alta.Themes/Variants/Dark/Brushes.axaml",
+      "sha256": "de21725a68efc69e8b9bec4fd7ef6e2d7a2be5b0d76b656e0282b0871412a76b",
+      "content": "<ResourceDictionary xmlns=\"https://github.com/avaloniaui\"\n                    xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\">\n\n    <ResourceDictionary.MergedDictionaries>\n        <ResourceInclude Source=\"avares://Alta.Themes/Colors.axaml\"/>\n    </ResourceDictionary.MergedDictionaries>\n\n    <SolidColorBrush x:Key=\"DefaultBackgroundBrush\" Color=\"{StaticResource DarkGray14}\"/>\n    <SolidColorBrush x:Key=\"DefaultFocusBorderBrush\" Color=\"{StaticResource DarkBlue9}\"/>\n\n    <!-- Button Controls -->\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundHoverBrush\" Color=\"{StaticResource DarkBlue9}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundPressedBrush\" Color=\"{StaticResource DarkBlue12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundLoadingBrush\" Color=\"{StaticResource DarkBlue12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundHoverBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundPressedBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundDisabledBrush\" Color=\"{StaticResource DarkGray7}\"/>\n\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundBrush\" Color=\"{StaticResource DarkGray13}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundHoverBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundPressedBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundLoadingBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderHoverBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderPressedBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderLoadingBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryForegroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryForegroundDisabledBrush\" Color=\"{StaticResource DarkGray9}\"/>\n\n    <!-- Radio Button -->\n    <SolidColorBrush x:Key=\"RadioButtonInnerCircleBrush\" Color=\"{StaticResource DarkGray15}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonInnerCircleDisabledBrush\" Color=\"{StaticResource DarkGray13}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleHoverBrush\" Color=\"{StaticResource DarkGray6}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleFocusBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleInvalidBrush\" Color=\"{StaticResource DarkRed7}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleDisabledBrush\" Color=\"{StaticResource DarkGray6}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffBackgroundBrush\" Color=\"{StaticResource DarkGray15}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    \n    <SolidColorBrush x:Key=\"RadioButtonOnOuterCircleFocusBrush\" Color=\"{StaticResource DarkBlue9}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnOuterCircleInvalidBrush\" Color=\"{StaticResource DarkRed7}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnOuterCircleDisabledBrush\" Color=\"{StaticResource DarkGray8}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnBackgroundBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnBackgroundHoverBrush\" Color=\"{StaticResource DarkBlue9}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray12}\"/>\n\n    <!-- Toggle -->\n    <SolidColorBrush x:Key=\"ToggleInactiveBackgroundBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"ToggleActiveBackgroundBrush\" Color=\"{StaticResource DarkBlue6}\"/>\n    <SolidColorBrush x:Key=\"ToggleDisabledBackgroundBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ToggleCircleBackgroundBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ToggleCircleBorderBrush\" Color=\"{StaticResource DarkGray10}\"/>\n\n    <!-- CheckBox -->\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBackgroundBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderHoverBrush\" Color=\"{StaticResource DarkGray8}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderPressedBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderInvalidBrush\" Color=\"{StaticResource DarkRed7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>\n\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBorderPressedBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBorderInvalidBrush\" Color=\"{StaticResource DarkRed7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBorderDisabledBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundHoverBrush\" Color=\"{StaticResource DarkBlue9}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundPressedBrush\" Color=\"{StaticResource DarkBlue9}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundInvalidBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedGlyphBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedGlyphDisabledBrush\" Color=\"{StaticResource DarkGray10}\"/>\n\n\t<!-- Text Controls -->\n    <SolidColorBrush x:Key=\"TextControlBackgroundBrush\" Color=\"{StaticResource DarkGray15}\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundHoverBrush\" Color=\"{StaticResource DarkGray15}\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundFocusBrush\" Color=\"{StaticResource DarkGray15}\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundInvalidBrush\" Color=\"{StaticResource DarkGray15}\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundLoadingBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundDisabledBrush\" Color=\"{StaticResource DarkGray12}\"/>\n\n    <SolidColorBrush x:Key=\"TextControlBorderBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderHoverBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderFocusBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderInvalidBrush\" Color=\"{StaticResource DarkRed11}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderLoadingBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderDisabledBrush\" Color=\"{StaticResource DarkGray12}\"/>\n\n    <SolidColorBrush x:Key=\"TextControlForegroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"TextControlForegroundDisabledBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"TextControlPlaceholderForegroundBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"TextControlHintForegroundBrush\" Color=\"{StaticResource DarkGray9}\"/>\n\n    <!-- Icons -->\n    <SolidColorBrush x:Key=\"GlyphBrush\" Color=\"{StaticResource DarkGray8}\"/>\n    <SolidColorBrush x:Key=\"ChevroneGlyphBrush\" Color=\"{StaticResource DarkGray9}\"/>\n\n    <!-- Dropdown/Menu -->\n    <SolidColorBrush x:Key=\"DropdownBackgroundBrush\" Color=\"{StaticResource DarkGray13}\"/>\n    <SolidColorBrush x:Key=\"DropdownHoverBrush\" Color=\"{StaticResource DarkGray12}\"/>\n    <SolidColorBrush x:Key=\"DropdownPressedBrush\" Color=\"{StaticResource DarkGray14}\"/>\n    <SolidColorBrush x:Key=\"DropdownSelectedBrush\" Color=\"{StaticResource DarkBlue12}\"/>\n    <SolidColorBrush x:Key=\"DropdownSelectedHoverBrush\" Color=\"{StaticResource DarkBlue10}\"/>\n    <SolidColorBrush x:Key=\"DropdownBorderBrush\" Color=\"White\" Opacity=\"0.2\"/>\n\n    <!-- ScrollBar -->\n    <SolidColorBrush x:Key=\"ScrollBarThumbBrush\" Color=\"{StaticResource DarkGray10}\"/>\n\n    <!-- ProgressBar -->\n    <SolidColorBrush x:Key=\"ProgressBarBackgroundBrush\" Color=\"{StaticResource DarkGray11}\"/>\n    <SolidColorBrush x:Key=\"ProgressBarProgressBrush\" Color=\"{StaticResource DarkBlue7}\"/>\n    <SolidColorBrush x:Key=\"ProgressBarTextForegroundBrush\" Color=\"{StaticResource DarkGray7}\"/>\n    <SolidColorBrush x:Key=\"ProgressBarHintTextForegroundBrush\" Color=\"{StaticResource DarkGray10}\"/>\n\n    <!-- Separator -->\n    <SolidColorBrush x:Key=\"SeparatorBrush\" Color=\"{StaticResource DarkGray11}\"/>\n\n    <!-- ToolTip -->\n    <SolidColorBrush x:Key=\"ToolTipBackgroundBrush\" Color=\"{StaticResource DarkGray14}\"/>\n    <SolidColorBrush x:Key=\"ToolTipBorderBrush\" Color=\"{StaticResource DarkGray10}\"/>\n    <SolidColorBrush x:Key=\"ToolTipTextForegroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ToolTipHintTextForegroundBrush\" Color=\"{StaticResource DarkGray6}\"/>\n\n    <LinearGradientBrush x:Key=\"MainWindowTitleBackgroundBrush\">\n        <GradientStop Color=\"#690C4C\" Offset=\"0.0\" />\n        <GradientStop Color=\"#1F4EA7\" Offset=\"0.5\" />\n        <GradientStop Color=\"#0A1557\" Offset=\"1.0\" />\n    </LinearGradientBrush>\n    <SolidColorBrush x:Key=\"MainWindowTitleForegroundBrush\" Color=\"White\"/>\n\n\t<!-- Lines -->\n    <VisualBrush x:Key=\"WavyUnderlineErrorBrush\" TileMode=\"Tile\" DestinationRect=\"0, 0, 8, 14\">\n        <VisualBrush.Visual>\n            <Canvas Width=\"12\" Height=\"5\">\n                <Path Data=\"M0,3 Q3,6 6,3 Q9,0 12,3\"\n                      Stroke=\"#EE5580\"\n                      StrokeThickness=\"2\"\n                      StrokeLineCap=\"Round\"\n                      StrokeJoin=\"Round\"/>\n            </Canvas>\n        </VisualBrush.Visual>\n    </VisualBrush>\n\n\t<!-- Dock -->\n    <SolidColorBrush x:Key=\"DockApplicationAccentBrush\" Color=\"{StaticResource DarkGray13}\" />\n    <SolidColorBrush x:Key=\"DockThemeBackgroundBrush\" Color=\"{StaticResource DarkGray13}\" />\n    <SolidColorBrush x:Key=\"DockThemeBorderLowBrush\" Color=\"{StaticResource DarkGray11}\" />\n\n    <!-- TextEditor -->\n    <StaticResource x:Key=\"TextEditorBackgroundBrush\" ResourceKey=\"DefaultBackgroundBrush\"/>\n\n    <!-- TreeDataGrid -->\n    <StaticResource x:Key=\"TreeDataGridRowBackgroundBrush\" ResourceKey=\"DefaultBackgroundBrush\" />\n    <StaticResource x:Key=\"TreeDataGridAltRowBackgroundBrush\" ResourceKey=\"DefaultBackgroundBrush\" />\n    <SolidColorBrush x:Key=\"TreeDataGridForegroundBrush\" Color=\"{StaticResource DarkGray7}\" />\n\n    <SolidColorBrush x:Key=\"TreeDataGridGridLinesBrush\" Color=\"Transparent\" /> <!-- Make default lines transparent so we draw correct lines ourselves -->\n    <SolidColorBrush x:Key=\"TreeDataGridSeparatorBrush\" Color=\"{StaticResource DarkGray12}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBrush\" Color=\"{StaticResource DarkGray13}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBackgroundPointerOverBrush\" Color=\"{StaticResource DarkGray13}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBackgroundPressedBrush\" Color=\"{StaticResource DarkGray13}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBorderBrushPointerOverBrush\" Color=\"{StaticResource DarkGray12}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBorderBrushPressedBrush\" Color=\"{StaticResource DarkGray12}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderForegroundPointerOverBrush\" Color=\"{StaticResource DarkGray7}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderForegroundPressedBrush\" Color=\"{StaticResource DarkGray7}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridSelectedCellBackgroundBrush\" Color=\"{StaticResource DarkBlue13}\" />\n\n    <!-- AutoCompletion -->\n    <StaticResource x:Key=\"CompletionWindowBackground\" ResourceKey=\"DefaultBackgroundBrush\"/>\n    <SolidColorBrush x:Key=\"CompletionWindowSelectedItemBackground\" Color=\"{StaticResource DarkBlue13}\"/>\n    <SolidColorBrush x:Key=\"CompletionWindowHintBackground\" Color=\"#3D414B\"/>\n    <SolidColorBrush x:Key=\"CompletionWindowLabelDescriptionForeground\" Color=\"{StaticResource LightGray8}\"/>\n    <SolidColorBrush x:Key=\"AutoCompleteBoxSuggestionsListBorderBrush\" Color=\"Black\" Opacity=\"0.36\"/>\n\n    <!-- TabView -->\n    <StaticResource x:Key=\"TabViewBackgroundBrush\" ResourceKey=\"DefaultBackgroundBrush\"/>\n\n\t<!-- ToolBar -->\n\t<SolidColorBrush x:Key=\"ToolBarButtonPressedBackgroundBrush\" Color=\"Transparent\"/>\n\n</ResourceDictionary>\n",
+      "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Dark/Brushes.axaml",
       "role": "shared_or_context_dependency"
     },
     {
@@ -25797,9 +25797,9 @@
       "path": "Alta.Themes/Variants/Light/Brushes.axaml",
       "encoding": "utf-8",
       "byte_count": 12853,
-      "sha256": "3fb61e82fa6d61cb7d80f0caf2fe92523b94e173eee407f015ea8f56df7323b4",
-      "content": "<ResourceDictionary xmlns=\"https://github.com/avaloniaui\"\n                    xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\">\n\n    <ResourceDictionary.MergedDictionaries>\n        <ResourceInclude Source=\"avares://Alta.Themes/Colors.axaml\"/>\n    </ResourceDictionary.MergedDictionaries>\n\n    <SolidColorBrush x:Key=\"DefaultBackgroundBrush\" Color=\"{StaticResource LightGray1}\"/>\n    <SolidColorBrush x:Key=\"DefaultFocusBorderBrush\" Color=\"{StaticResource LightBlue12}\"/>\n\n    <!-- Button Controls -->\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundBrush\" Color=\"{StaticResource LightBlue9}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundHoverBrush\" Color=\"{StaticResource LightBlue11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundPressedBrush\" Color=\"{StaticResource LightBlue12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundLoadingBrush\" Color=\"{StaticResource LightBlue12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundDisabledBrush\" Color=\"{StaticResource LightGray3}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundHoverBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundPressedBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundDisabledBrush\" Color=\"{StaticResource LightGray7}\"/>\n\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundHoverBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundPressedBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundLoadingBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundDisabledBrush\" Color=\"{StaticResource LightGray3}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderHoverBrush\" Color=\"{StaticResource LightGray8}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderPressedBrush\" Color=\"{StaticResource LightGray10}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderLoadingBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderDisabledBrush\" Color=\"{StaticResource LightGray5}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryForegroundBrush\" Color=\"{StaticResource LightGray12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryForegroundDisabledBrush\" Color=\"{StaticResource LightGray7}\"/>\n\n    <!-- Radio Button -->\n    <SolidColorBrush x:Key=\"RadioButtonInnerCircleBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"RadioButtonInnerCircleDisabledBrush\" Color=\"{StaticResource LightGray8}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleBrush\" Color=\"{StaticResource LightGray8}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleHoverBrush\" Color=\"{StaticResource LightGray12}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleFocusBrush\" Color=\"{StaticResource LightBlue9}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleInvalidBrush\" Color=\"{StaticResource LightRed8}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleDisabledBrush\" Color=\"{StaticResource LightGray5}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffBackgroundDisabledBrush\" Color=\"{StaticResource LightGray3}\"/>\n    \n    <SolidColorBrush x:Key=\"RadioButtonOnOuterCircleFocusBrush\" Color=\"{StaticResource LightBlue12}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnOuterCircleInvalidBrush\" Color=\"{StaticResource LightRed8}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnOuterCircleDisabledBrush\" Color=\"{StaticResource LightGray5}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnBackgroundBrush\" Color=\"{StaticResource LightBlue9}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnBackgroundHoverBrush\" Color=\"{StaticResource LightBlue12}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnBackgroundDisabledBrush\" Color=\"{StaticResource LightGray3}\"/>\n\n    <!-- Toggle -->\n    <SolidColorBrush x:Key=\"ToggleInactiveBackgroundBrush\" Color=\"{StaticResource LightGray8}\"/>\n    <SolidColorBrush x:Key=\"ToggleActiveBackgroundBrush\" Color=\"{StaticResource LightBlue9}\"/>\n    <SolidColorBrush x:Key=\"ToggleDisabledBackgroundBrush\" Color=\"{StaticResource LightGray4}\"/>\n    <SolidColorBrush x:Key=\"ToggleCircleBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ToggleCircleBorderBrush\" Color=\"{StaticResource LightGray6}\"/>\n\n    <!-- CheckBox -->\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBackgroundDisabledBrush\" Color=\"{StaticResource LightGray4}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderBrush\" Color=\"{StaticResource LightGray7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderHoverBrush\" Color=\"{StaticResource LightGray12}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderPressedBrush\" Color=\"{StaticResource LightBlue8}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderInvalidBrush\" Color=\"{StaticResource LightRed8}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderDisabledBrush\" Color=\"{StaticResource LightGray6}\"/>\n\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBorderPressedBrush\" Color=\"{StaticResource LightBlue10}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBorderInvalidBrush\" Color=\"{StaticResource LightRed8}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBorderDisabledBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundBrush\" Color=\"{StaticResource LightBlue9}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundHoverBrush\" Color=\"{StaticResource LightBlue11}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundPressedBrush\" Color=\"{StaticResource LightBlue8}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundInvalidBrush\" Color=\"{StaticResource LightBlue8}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundDisabledBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedGlyphBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedGlyphDisabledBrush\" Color=\"White\"/>\n\n\t<!-- Text Controls -->\n    <SolidColorBrush x:Key=\"TextControlBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundHoverBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundFocusBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundInvalidBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundLoadingBrush\" Color=\"{StaticResource LightGray4}\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundDisabledBrush\" Color=\"{StaticResource LightGray2}\"/>\n\n    <SolidColorBrush x:Key=\"TextControlBorderBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderHoverBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderFocusBrush\" Color=\"{StaticResource LightBlue9}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderInvalidBrush\" Color=\"{StaticResource LightRed9}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderLoadingBrush\" Color=\"{StaticResource LightGray4}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderDisabledBrush\" Color=\"{StaticResource LightGray4}\"/>\n\n    <SolidColorBrush x:Key=\"TextControlForegroundBrush\" Color=\"{StaticResource LightGray12}\"/>\n    <SolidColorBrush x:Key=\"TextControlForegroundDisabledBrush\" Color=\"{StaticResource LightGray7}\"/>\n    <SolidColorBrush x:Key=\"TextControlPlaceholderForegroundBrush\" Color=\"{StaticResource LightGray7}\"/>\n    <SolidColorBrush x:Key=\"TextControlHintForegroundBrush\" Color=\"{StaticResource LightGray9}\"/>\n\n    <!-- Icons -->\n    <SolidColorBrush x:Key=\"GlyphBrush\" Color=\"{StaticResource DarkGray8}\"/>\n    <SolidColorBrush x:Key=\"ChevroneGlyphBrush\" Color=\"{StaticResource LightGray9}\"/>\n\n    <!-- Dropdown/Menu -->\n    <SolidColorBrush x:Key=\"DropdownBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"DropdownHoverBrush\" Color=\"{StaticResource LightBlue4}\"/>\n    <SolidColorBrush x:Key=\"DropdownPressedBrush\" Color=\"{StaticResource LightBlue6}\"/>\n    <SolidColorBrush x:Key=\"DropdownSelectedBrush\" Color=\"{StaticResource LightBlue8}\"/>\n    <SolidColorBrush x:Key=\"DropdownSelectedHoverBrush\" Color=\"{StaticResource LightBlue7}\"/>\n    <SolidColorBrush x:Key=\"DropdownBorderBrush\" Color=\"Black\" Opacity=\"0.2\"/>\n\n    <!-- ScrollBar -->\n    <SolidColorBrush x:Key=\"ScrollBarThumbBrush\" Color=\"{StaticResource LightGray8}\"/>\n\n    <!-- ProgressBar -->\n    <SolidColorBrush x:Key=\"ProgressBarBackgroundBrush\" Color=\"{StaticResource LightGray4}\"/>\n    <SolidColorBrush x:Key=\"ProgressBarProgressBrush\" Color=\"{StaticResource LightBlue8}\"/>\n    <SolidColorBrush x:Key=\"ProgressBarTextForegroundBrush\" Color=\"{StaticResource LightGray15}\"/>\n    <SolidColorBrush x:Key=\"ProgressBarHintTextForegroundBrush\" Color=\"{StaticResource LightGray8}\"/>\n\n    <!-- Separator -->\n    <SolidColorBrush x:Key=\"SeparatorBrush\" Color=\"{StaticResource LightGray4}\"/>\n\n    <!-- ToolTip -->\n    <SolidColorBrush x:Key=\"ToolTipBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ToolTipBorderBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"ToolTipTextForegroundBrush\" Color=\"Black\"/>\n    <SolidColorBrush x:Key=\"ToolTipHintTextForegroundBrush\" Color=\"{StaticResource LightGray10}\"/>\n\n    <LinearGradientBrush x:Key=\"MainWindowTitleBackgroundBrush\">\n        <GradientStop Color=\"#690C4C\" Offset=\"0.0\" />\n        <GradientStop Color=\"#1F4EA7\" Offset=\"0.5\" />\n        <GradientStop Color=\"#0A1557\" Offset=\"1.0\" />\n    </LinearGradientBrush>\n    <SolidColorBrush x:Key=\"MainWindowTitleForegroundBrush\" Color=\"White\"/>\n\n    <!-- Lines -->\n    <VisualBrush x:Key=\"WavyUnderlineErrorBrush\" TileMode=\"Tile\" DestinationRect=\"0, 0, 8, 14\">\n        <VisualBrush.Visual>\n            <Canvas Width=\"12\" Height=\"5\">\n                <Path Data=\"M0,3 Q3,6 6,3 Q9,0 12,3\"\n                      Stroke=\"#EE5580\"\n                      StrokeThickness=\"2\"\n                      StrokeLineCap=\"Round\"\n                      StrokeJoin=\"Round\"/>\n            </Canvas>\n        </VisualBrush.Visual>\n    </VisualBrush>\n\n\t<!-- Dock -->\n    <SolidColorBrush x:Key=\"DockApplicationAccentBrush\" Color=\"{StaticResource LightGray2}\" />\n    <SolidColorBrush x:Key=\"DockThemeBackgroundBrush\" Color=\"{StaticResource LightGray2}\" />\n    <SolidColorBrush x:Key=\"DockThemeBorderLowBrush\" Color=\"{StaticResource DarkGray11}\" />\n\n    <!-- TextEditor -->\n    <SolidColorBrush x:Key=\"TextEditorBackgroundBrush\" Color=\"White\"/>\n\n    <!-- TreeDataGrid -->\n    <SolidColorBrush x:Key=\"TreeDataGridRowBackgroundBrush\" Color=\"White\" />\n    <SolidColorBrush x:Key=\"TreeDataGridAltRowBackgroundBrush\" Color=\"{StaticResource LightGray2}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridForegroundBrush\" Color=\"{StaticResource LightGray12}\" />\n\n    <SolidColorBrush x:Key=\"TreeDataGridGridLinesBrush\" Color=\"Transparent\" /> <!-- Make default lines transparent so we draw correct lines ourselves -->\n    <SolidColorBrush x:Key=\"TreeDataGridSeparatorBrush\" Color=\"{StaticResource LightGray4}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBrush\" Color=\"{StaticResource LightGray2}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBackgroundPointerOverBrush\" Color=\"{StaticResource LightGray2}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBackgroundPressedBrush\" Color=\"{StaticResource LightGray2}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBorderBrushPointerOverBrush\" Color=\"{StaticResource LightGray4}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBorderBrushPressedBrush\" Color=\"{StaticResource LightGray4}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderForegroundPointerOverBrush\" Color=\"{StaticResource LightGray12}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderForegroundPressedBrush\" Color=\"{StaticResource LightGray12}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridSelectedCellBackgroundBrush\" Color=\"{StaticResource LightBlue3}\" />\n\n    <!-- AutoCompletion -->\n    <StaticResource x:Key=\"CompletionWindowBackground\" ResourceKey=\"DefaultBackgroundBrush\"/>\n    <SolidColorBrush x:Key=\"CompletionWindowSelectedItemBackground\" Color=\"{StaticResource LightBlue3}\"/>\n    <SolidColorBrush x:Key=\"CompletionWindowHintBackground\" Color=\"{StaticResource LightGray2}\"/>\n    <SolidColorBrush x:Key=\"CompletionWindowLabelDescriptionForeground\" Color=\"{StaticResource LightGray7}\"/>\n    <SolidColorBrush x:Key=\"AutoCompleteBoxSuggestionsListBorderBrush\" Color=\"Black\" Opacity=\"0.36\"/>\n\n    <!-- TabView -->\n    <StaticResource x:Key=\"TabViewBackgroundBrush\" ResourceKey=\"DefaultBackgroundBrush\"/>\n\n\t<!-- ToolBar -->\n\t<SolidColorBrush x:Key=\"ToolBarButtonPressedBackgroundBrush\" Color=\"Transparent\"/>\n\n</ResourceDictionary>\n",
-      "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/f80d65b8d9f9e0b8e75614fda0be0862b6694318/Alta.Themes/Variants/Light/Brushes.axaml",
+      "sha256": "0254c38fe1713f0dc9065c754ac7a28ee00b6630b1d4feb8dc4a3a580504a5a0",
+      "content": "<ResourceDictionary xmlns=\"https://github.com/avaloniaui\"\n                    xmlns:x=\"http://schemas.microsoft.com/winfx/2006/xaml\">\n\n    <ResourceDictionary.MergedDictionaries>\n        <ResourceInclude Source=\"avares://Alta.Themes/Colors.axaml\"/>\n    </ResourceDictionary.MergedDictionaries>\n\n    <SolidColorBrush x:Key=\"DefaultBackgroundBrush\" Color=\"{StaticResource LightGray1}\"/>\n    <SolidColorBrush x:Key=\"DefaultFocusBorderBrush\" Color=\"{StaticResource LightBlue12}\"/>\n\n    <!-- Button Controls -->\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundBrush\" Color=\"{StaticResource LightBlue9}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundHoverBrush\" Color=\"{StaticResource LightBlue11}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundPressedBrush\" Color=\"{StaticResource LightBlue12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundLoadingBrush\" Color=\"{StaticResource LightBlue12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlBackgroundDisabledBrush\" Color=\"{StaticResource LightGray3}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundHoverBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundPressedBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlForegroundDisabledBrush\" Color=\"{StaticResource LightGray7}\"/>\n\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundHoverBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundPressedBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundLoadingBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBackgroundDisabledBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderHoverBrush\" Color=\"{StaticResource LightGray8}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderPressedBrush\" Color=\"{StaticResource LightGray10}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderLoadingBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryBorderDisabledBrush\" Color=\"{StaticResource LightGray7}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryForegroundBrush\" Color=\"{StaticResource LightGray12}\"/>\n    <SolidColorBrush x:Key=\"ButtonControlSecondaryForegroundDisabledBrush\" Color=\"{StaticResource LightGray7}\"/>\n\n    <!-- Radio Button -->\n    <SolidColorBrush x:Key=\"RadioButtonInnerCircleBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"RadioButtonInnerCircleDisabledBrush\" Color=\"{StaticResource LightGray8}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleBrush\" Color=\"{StaticResource LightGray8}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleHoverBrush\" Color=\"{StaticResource LightGray12}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleFocusBrush\" Color=\"{StaticResource LightBlue8}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleInvalidBrush\" Color=\"{StaticResource LightRed8}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffOuterCircleDisabledBrush\" Color=\"{StaticResource LightGray5}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOffBackgroundDisabledBrush\" Color=\"{StaticResource LightGray4}\"/>\n    \n    <SolidColorBrush x:Key=\"RadioButtonOnOuterCircleFocusBrush\" Color=\"{StaticResource LightBlue10}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnOuterCircleInvalidBrush\" Color=\"{StaticResource LightRed8}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnOuterCircleDisabledBrush\" Color=\"{StaticResource LightGray5}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnBackgroundBrush\" Color=\"{StaticResource LightBlue8}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnBackgroundHoverBrush\" Color=\"{StaticResource LightBlue11}\"/>\n    <SolidColorBrush x:Key=\"RadioButtonOnBackgroundDisabledBrush\" Color=\"{StaticResource LightGray3}\"/>\n\n    <!-- Toggle -->\n    <SolidColorBrush x:Key=\"ToggleInactiveBackgroundBrush\" Color=\"{StaticResource LightGray8}\"/>\n    <SolidColorBrush x:Key=\"ToggleActiveBackgroundBrush\" Color=\"{StaticResource LightBlue8}\"/>\n    <SolidColorBrush x:Key=\"ToggleDisabledBackgroundBrush\" Color=\"{StaticResource LightGray4}\"/>\n    <SolidColorBrush x:Key=\"ToggleCircleBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ToggleCircleBorderBrush\" Color=\"{StaticResource LightGray6}\"/>\n\n    <!-- CheckBox -->\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBackgroundDisabledBrush\" Color=\"{StaticResource LightGray4}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderBrush\" Color=\"{StaticResource LightGray7}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderHoverBrush\" Color=\"{StaticResource LightGray12}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderPressedBrush\" Color=\"{StaticResource LightBlue8}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderInvalidBrush\" Color=\"{StaticResource LightRed8}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxUncheckedBorderDisabledBrush\" Color=\"{StaticResource LightGray6}\"/>\n\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBorderPressedBrush\" Color=\"{StaticResource LightBlue10}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBorderInvalidBrush\" Color=\"{StaticResource LightRed8}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBorderDisabledBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundBrush\" Color=\"{StaticResource LightBlue9}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundHoverBrush\" Color=\"{StaticResource LightBlue11}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundPressedBrush\" Color=\"{StaticResource LightBlue8}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundInvalidBrush\" Color=\"{StaticResource LightBlue8}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedBackgroundDisabledBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedGlyphBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"CheckBoxCheckedGlyphDisabledBrush\" Color=\"White\"/>\n\n\t<!-- Text Controls -->\n    <SolidColorBrush x:Key=\"TextControlBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundHoverBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundFocusBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundInvalidBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundLoadingBrush\" Color=\"{StaticResource LightGray4}\"/>\n    <SolidColorBrush x:Key=\"TextControlBackgroundDisabledBrush\" Color=\"{StaticResource LightGray4}\"/>\n\n    <SolidColorBrush x:Key=\"TextControlBorderBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderHoverBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderFocusBrush\" Color=\"{StaticResource LightBlue9}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderInvalidBrush\" Color=\"{StaticResource LightRed9}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderLoadingBrush\" Color=\"{StaticResource LightGray4}\"/>\n    <SolidColorBrush x:Key=\"TextControlBorderDisabledBrush\" Color=\"{StaticResource LightGray4}\"/>\n\n    <SolidColorBrush x:Key=\"TextControlForegroundBrush\" Color=\"{StaticResource LightGray12}\"/>\n    <SolidColorBrush x:Key=\"TextControlForegroundDisabledBrush\" Color=\"{StaticResource LightGray7}\"/>\n    <SolidColorBrush x:Key=\"TextControlPlaceholderForegroundBrush\" Color=\"{StaticResource LightGray7}\"/>\n    <SolidColorBrush x:Key=\"TextControlHintForegroundBrush\" Color=\"{StaticResource LightGray9}\"/>\n\n    <!-- Icons -->\n    <SolidColorBrush x:Key=\"GlyphBrush\" Color=\"{StaticResource DarkGray8}\"/>\n    <SolidColorBrush x:Key=\"ChevroneGlyphBrush\" Color=\"{StaticResource LightGray9}\"/>\n\n    <!-- Dropdown/Menu -->\n    <SolidColorBrush x:Key=\"DropdownBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"DropdownHoverBrush\" Color=\"{StaticResource LightBlue4}\"/>\n    <SolidColorBrush x:Key=\"DropdownPressedBrush\" Color=\"{StaticResource LightBlue6}\"/>\n    <SolidColorBrush x:Key=\"DropdownSelectedBrush\" Color=\"{StaticResource LightBlue8}\"/>\n    <SolidColorBrush x:Key=\"DropdownSelectedHoverBrush\" Color=\"{StaticResource LightBlue7}\"/>\n    <SolidColorBrush x:Key=\"DropdownBorderBrush\" Color=\"Black\" Opacity=\"0.2\"/>\n\n    <!-- ScrollBar -->\n    <SolidColorBrush x:Key=\"ScrollBarThumbBrush\" Color=\"{StaticResource LightGray8}\"/>\n\n    <!-- ProgressBar -->\n    <SolidColorBrush x:Key=\"ProgressBarBackgroundBrush\" Color=\"{StaticResource LightGray5}\"/>\n    <SolidColorBrush x:Key=\"ProgressBarProgressBrush\" Color=\"{StaticResource LightBlue8}\"/>\n    <SolidColorBrush x:Key=\"ProgressBarTextForegroundBrush\" Color=\"{StaticResource LightGray15}\"/>\n    <SolidColorBrush x:Key=\"ProgressBarHintTextForegroundBrush\" Color=\"{StaticResource LightGray8}\"/>\n\n    <!-- Separator -->\n    <SolidColorBrush x:Key=\"SeparatorBrush\" Color=\"{StaticResource LightGray4}\"/>\n\n    <!-- ToolTip -->\n    <SolidColorBrush x:Key=\"ToolTipBackgroundBrush\" Color=\"White\"/>\n    <SolidColorBrush x:Key=\"ToolTipBorderBrush\" Color=\"{StaticResource LightGray6}\"/>\n    <SolidColorBrush x:Key=\"ToolTipTextForegroundBrush\" Color=\"Black\"/>\n    <SolidColorBrush x:Key=\"ToolTipHintTextForegroundBrush\" Color=\"{StaticResource LightGray10}\"/>\n\n    <LinearGradientBrush x:Key=\"MainWindowTitleBackgroundBrush\">\n        <GradientStop Color=\"#690C4C\" Offset=\"0.0\" />\n        <GradientStop Color=\"#1F4EA7\" Offset=\"0.5\" />\n        <GradientStop Color=\"#0A1557\" Offset=\"1.0\" />\n    </LinearGradientBrush>\n    <SolidColorBrush x:Key=\"MainWindowTitleForegroundBrush\" Color=\"White\"/>\n\n    <!-- Lines -->\n    <VisualBrush x:Key=\"WavyUnderlineErrorBrush\" TileMode=\"Tile\" DestinationRect=\"0, 0, 8, 14\">\n        <VisualBrush.Visual>\n            <Canvas Width=\"12\" Height=\"5\">\n                <Path Data=\"M0,3 Q3,6 6,3 Q9,0 12,3\"\n                      Stroke=\"#EE5580\"\n                      StrokeThickness=\"2\"\n                      StrokeLineCap=\"Round\"\n                      StrokeJoin=\"Round\"/>\n            </Canvas>\n        </VisualBrush.Visual>\n    </VisualBrush>\n\n\t<!-- Dock -->\n    <SolidColorBrush x:Key=\"DockApplicationAccentBrush\" Color=\"{StaticResource LightGray2}\" />\n    <SolidColorBrush x:Key=\"DockThemeBackgroundBrush\" Color=\"{StaticResource LightGray2}\" />\n    <SolidColorBrush x:Key=\"DockThemeBorderLowBrush\" Color=\"{StaticResource DarkGray11}\" />\n\n    <!-- TextEditor -->\n    <SolidColorBrush x:Key=\"TextEditorBackgroundBrush\" Color=\"White\"/>\n\n    <!-- TreeDataGrid -->\n    <SolidColorBrush x:Key=\"TreeDataGridRowBackgroundBrush\" Color=\"White\" />\n    <SolidColorBrush x:Key=\"TreeDataGridAltRowBackgroundBrush\" Color=\"{StaticResource LightGray2}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridForegroundBrush\" Color=\"{StaticResource LightGray12}\" />\n\n    <SolidColorBrush x:Key=\"TreeDataGridGridLinesBrush\" Color=\"Transparent\" /> <!-- Make default lines transparent so we draw correct lines ourselves -->\n    <SolidColorBrush x:Key=\"TreeDataGridSeparatorBrush\" Color=\"{StaticResource LightGray4}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBrush\" Color=\"{StaticResource LightGray2}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBackgroundPointerOverBrush\" Color=\"{StaticResource LightGray2}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBackgroundPressedBrush\" Color=\"{StaticResource LightGray2}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBorderBrushPointerOverBrush\" Color=\"{StaticResource LightGray4}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderBorderBrushPressedBrush\" Color=\"{StaticResource LightGray4}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderForegroundPointerOverBrush\" Color=\"{StaticResource LightGray12}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridHeaderForegroundPressedBrush\" Color=\"{StaticResource LightGray12}\" />\n    <SolidColorBrush x:Key=\"TreeDataGridSelectedCellBackgroundBrush\" Color=\"{StaticResource LightBlue3}\" />\n\n    <!-- AutoCompletion -->\n    <StaticResource x:Key=\"CompletionWindowBackground\" ResourceKey=\"DefaultBackgroundBrush\"/>\n    <SolidColorBrush x:Key=\"CompletionWindowSelectedItemBackground\" Color=\"{StaticResource LightBlue3}\"/>\n    <SolidColorBrush x:Key=\"CompletionWindowHintBackground\" Color=\"{StaticResource LightGray2}\"/>\n    <SolidColorBrush x:Key=\"CompletionWindowLabelDescriptionForeground\" Color=\"{StaticResource LightGray7}\"/>\n    <SolidColorBrush x:Key=\"AutoCompleteBoxSuggestionsListBorderBrush\" Color=\"Black\" Opacity=\"0.36\"/>\n\n    <!-- TabView -->\n    <StaticResource x:Key=\"TabViewBackgroundBrush\" ResourceKey=\"DefaultBackgroundBrush\"/>\n\n\t<!-- ToolBar -->\n\t<SolidColorBrush x:Key=\"ToolBarButtonPressedBackgroundBrush\" Color=\"Transparent\"/>\n\n</ResourceDictionary>\n",
+      "url": "https://rnd.owen.ru/softwaredevelopmentbureau/alta.themes/-/blob/7cfd30c7ef29712a7634c8e222a8c533e3f3832f/Alta.Themes/Variants/Light/Brushes.axaml",
       "role": "shared_or_context_dependency"
     },
     {
@@ -25816,9 +25816,9 @@
     "status": "passed",
     "source_commit": "b5e6ddac6e5c2cdc4725e906a8f607d74d79aa73",
     "source_file_byte_equality": {
-      "matched": 24,
+      "matched": 23,
       "total": 25,
-      "percent": 96
+      "percent": 92
     },
     "selected_components": [
       {
@@ -25873,7 +25873,8 @@
       "resolved Light/Dark colors compared directly to source palette",
       "all direct runtime brush usage sites reconciled",
       "shared Button brushes in ToggleButton and exact TextBox hover resource checked",
-      "ALTAMVP-6636: Light/Brushes.axaml and four CheckBox colors verified against f80d65b8d9f9e0b8e75614fda0be0862b6694318; remaining source files retain the original snapshot."
+      "ALTAMVP-6636: Light/Brushes.axaml and four CheckBox colors verified against f80d65b8d9f9e0b8e75614fda0be0862b6694318; remaining source files retain the original snapshot.",
+      "ALTAMVP-6641: Light and Dark Brushes.axaml and 11 changed brush colors verified against 7cfd30c7ef29712a7634c8e222a8c533e3f3832f; other source files retain the original snapshot."
     ],
     "runtime_avalonia_tested": false
   },
