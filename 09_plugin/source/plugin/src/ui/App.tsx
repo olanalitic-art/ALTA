@@ -3,6 +3,7 @@ import {CatalogStore} from '../themes/store';
 import {findDataComponent, resolveDataComponent} from '../themes/catalog';
 import {resolveSupported} from '../themes/controls';
 import {styles} from '../themes/styles';
+import {colorDifference} from '../themes/figma-colors';
 import type {Selection} from '../themes/types';
 import {selectionMessage} from '../themes/messages';
 import {definitionFor,brushReference} from '../themes/reference';
@@ -71,14 +72,14 @@ export function App(){
   <div className="at-content" style={{colorScheme:context?.theme==='Dark'?'dark':'light'}} aria-live="polite" aria-busy={selection.status==='loading'||catalogState.loading}>
    {ready&&result?<><div className="at-section-head"><h3>Кисти Alta.Themes</h3><span className="at-count">{result.brushes.length}</span></div>
     {result.notes?.map(note=><p className="at-source-note" key={note}>{note}</p>)}
-    {result.brushes.map(brush=><section key={brush.property} className="at-brush" aria-label={'Кисть: '+brush.label}>
+    {result.brushes.map(brush=>{
+     const difference=colorDifference(brush,selection.figmaColors);
+     return <section key={brush.property} className="at-brush" aria-label={'Кисть: '+brush.label}>
      <div className="at-role"><span className="at-role-name">{brush.label}</span><span className="at-property">{brush.property}</span></div>
      <div className="at-key-row"><code className="at-key">{brush.key}</code><button type="button" className="at-copy" onClick={()=>void copy(brush.key)} aria-label={'Копировать '+brush.key}><CopyIcon/></button></div>
      <div className="at-color">{swatch(brush.color)&&<span className="at-swatch" style={{background:swatch(brush.color)}}/>}<span>{brush.color||'Цвет не разрешён'}</span>{brush.palette&&<><span aria-hidden="true">·</span><span>{brush.palette}</span></>}{brush.opacity&&<span>Непрозрачность: {brush.opacity}</span>}</div>
-     {dataComponent?.name==='ComboBox'&&context?.state.toLowerCase()==='disable'&&context.theme==='Light'
-      &&brush.property==='Background'&&brush.key==='TextControlBackgroundDisabledBrush'
-      &&brush.color?.toUpperCase()==='#F4F6F6'&&<p className="at-brush-warning">Цвет фона отличается от макета. В Figma #EBECEF, в Alta.Themes {brush.color}.</p>}
-    </section>)}
+     {difference&&<p className="at-brush-warning">Цвет отличается от макета. В Figma {difference}, в Alta.Themes {brush.color}.</p>}
+    </section>})}
     {dropdownIcon&&<section className="at-brush" aria-label={dropdownIcon}>
      <div className="at-role"><span className="at-role-name">{dropdownIcon}</span></div>
      <p className="at-source-note">Соответствие не найдено</p>
