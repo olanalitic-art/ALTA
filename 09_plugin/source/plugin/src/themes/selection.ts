@@ -1,4 +1,5 @@
 import type {ButtonContext,Selection} from './types';
+import {readFigmaColors} from './figma-colors';
 
 const norm=(s:string)=>s.trim().toLowerCase();
 const fields={variant:['variant','type','appearance','style','вариант','тип','оформление'],state:['state','состояние'],theme:['theme','тема']};
@@ -70,5 +71,6 @@ export async function readSelection(api:PluginAPI):Promise<Selection> {
   if(themes.length===1)context.theme=themes[0];
   else if(componentModes.length)context.theme='';
  }
- return {status:context.component?'selected':'unsupported',name:selected.name,context};
+ const figmaColors=await readFigmaColors(api,selected,context);
+ return {status:context.component?'selected':'unsupported',name:selected.name,context,figmaColors};
 }

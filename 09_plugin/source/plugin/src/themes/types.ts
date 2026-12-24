@@ -3,6 +3,7 @@ export interface ButtonContext { component:string; variant:string; state:string;
 export interface Selection {
  status:'empty'|'multiple'|'loading'|'selected'|'unsupported'|'error';
  name?:string; context?:ButtonContext; message?:string;
+ figmaColors?:Record<string,string>;
 }
 export interface Source { url?:string; file?:string; line?:number }
 export interface Setter { property:string; value:string|null; source?:Source }
