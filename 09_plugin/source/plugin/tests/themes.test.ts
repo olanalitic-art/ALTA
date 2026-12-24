@@ -9,6 +9,7 @@ import {contextFromProperties, readSelection} from '../src/themes/selection';
 import {CatalogStore} from '../src/themes/store';
 import {startThemes} from '../src/themes/controller';
 import {selectionMessage} from '../src/themes/messages';
+import {colorDifference} from '../src/themes/figma-colors';
 
 let passed = 0;
 async function test(name:string, fn:()=>unknown) { await fn(); console.log('PASS',name); passed++; }
@@ -202,6 +203,35 @@ await test('Real AltaIDE instance resolves theme through Components variable mod
  const instance:any={type:'INSTANCE',name:'AltaIDE/ButtonPrimary',componentProperties:{State:{type:'VARIANT',value:'Default'},Size:{type:'VARIANT',value:'Large'}},resolvedVariableModes:{components:'light',color:'palette'},getMainComponentAsync:async()=>({name:'State=Default',parent:{type:'COMPONENT_SET',name:'AltaIDE/ButtonPrimary'}})};
  const api:any={currentPage:{selection:[{type:'TEXT',name:'text',parent:instance}]},variables:{getVariableCollectionByIdAsync:async(id:string)=>({name:id==='components'?'Components':'Color',modes:[{modeId:'light',name:'Light'},{modeId:'palette',name:'Color'}]})}};
  const result=await readSelection(api);assert.equal(result.status,'selected');assert.deepEqual(result.context,context);
+});
+await test('Compare actual Figma paints by role and mode, skipping invisible strokes and hints', async()=>{
+ const layer = (name:string, variable:string, hex:string) => ({
+  name, type:'FRAME', fills:[{type:'SOLID',color:{r:0,g:0,b:0},boundVariables:{color:{id:variable}}}],
+  strokes:[], visible:true, opacity:1, hex,
+ });
+ const api:any = {
+  currentPage:{selection:[]},
+  variables:{getVariableByIdAsync:async(name:string)=>({
+   name,resolveForConsumer:(node:any)=>({resolvedType:'COLOR',value:{
+    r:parseInt(node.hex.slice(1,3),16)/255,g:parseInt(node.hex.slice(3,5),16)/255,b:parseInt(node.hex.slice(5,7),16)/255,a:1,
+   }}),
+  })},
+ };
+ const checkbox=layer('Checkbox','Checkbox/Checked/Background/Default','#5F81FF');
+ const selected={type:'COMPONENT',name:'AltaIDE/Checkbox',variantProperties:{Type:'Checked',State:'Default',Theme:'Light'},children:[checkbox]};
+ api.currentPage.selection=[selected];
+ const selection=await readSelection(api);
+ const brushes=resolveSupported(full(),selection.context!).brushes;
+ assert.equal(colorDifference(brushes.find(b=>b.property==='NormalRectangle.Background')!,selection.figmaColors),'#5F81FF');
+ assert.equal(colorDifference(brushes.find(b=>b.property==='NormalRectangle.BorderBrush')!,selection.figmaColors),undefined);
+ checkbox.hex='#4561DB';
+ assert.equal(colorDifference(brushes[0],(await readSelection(api)).figmaColors),undefined);
+ const field=layer('Field','Dropdown/Background/Disabled','#EBECEF');
+ api.currentPage.selection=[{type:'COMPONENT',name:'AltaIDE/Dropdown',variantProperties:{State:'Disable',Theme:'Light'},children:[field,layer('Hint','Dropdown/Hint','#9BA4BA')]}];
+ const dropdown=await readSelection(api);
+ assert.deepEqual(dropdown.figmaColors,{Background:'#EBECEF'});
+ assert.equal(colorDifference({property:'Background',label:'Фон',key:'any',color:'#EBECEF'},dropdown.figmaColors),undefined);
+ assert.equal(colorDifference({property:'Background',label:'Фон',key:'any',color:'#F4F6F6'},dropdown.figmaColors),'#EBECEF');
 });
 await test('Controller auto reads selection and ignores late old results',async()=>{
  const callbacks:Record<string,Function>={};const messages:any[]=[];let release:Function=()=>{};
